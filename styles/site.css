@@ -117,12 +117,13 @@ section[id],#telecharger{scroll-margin-top:90px}
   .hero{padding:104px 0 56px}
   .hero-aura{width:540px;height:540px;top:28%}
   .eyebrow,.section-kicker{font-size:10px;letter-spacing:.14em}
-  .hero h1{font-size:clamp(42px,13vw,52px);line-height:.96;letter-spacing:-.06em}
+  .hero h1{font-size:clamp(32px,10.8vw,52px);line-height:1.04;letter-spacing:-.055em;text-wrap:balance}
   .hero-lead{font-size:15px;line-height:1.55;max-width:36ch;margin:22px auto 24px}
   .store-actions{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;min-height:58px;width:100%;max-width:370px}
   .store-badge{min-width:0;width:100%;min-height:54px;padding:8px 4px}
   .store-copy small{font-size:11px}.store-copy strong{font-size:17px}
   .free-note{font-size:11px;line-height:1.45;max-width:310px;margin-top:10px}
+  .free-note a{display:inline-block}
   .session-flow{margin-top:42px}
   .flow-item{padding:16px;gap:12px;border-radius:17px}
   .flow-index{font-size:10px}
@@ -160,7 +161,6 @@ section[id],#telecharger{scroll-margin-top:90px}
 @media(max-width:340px){
   .shell{width:min(calc(100% - 22px),var(--max))}
   .header-cta{padding:8px 11px}
-  .hero h1{font-size:36px}
   .store-actions{gap:6px}
   .free-note{max-width:275px}
   .flow-item{padding:14px}
