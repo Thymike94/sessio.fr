@@ -19,3 +19,11 @@ Les consoles des boutiques gèrent leurs propres liens, déclarations de confide
 Un lien tel que `https://sessio.fr/?utm_source=instagram&utm_medium=social&utm_campaign=demo` transmet les trois codes aux liens d’ouverture de l’app sur la même page. Utiliser uniquement des codes de campagne publics et communs à tous les destinataires. Ne jamais y inclure de coordonnées ou d’identifiants personnels.
 
 Les paramètres ne sont ni stockés par le script du site, ni ajoutés aux adresses des boutiques. L’application déjà installée peut traiter un lien universel. Le passage par une boutique puis une nouvelle installation ne garantit aucune attribution. Les événements de clic de la page d’accueil restent locaux au navigateur en l’absence de collecteur.
+
+## Repli des liens mobiles
+
+Si l’application ne s’ouvre pas, les chemins `/app/programs/`, `/app/performance/`, `/app/history/`, `/app/pro/`, `/app/trial/` et `/app/goal/` proposent les boutiques. Le site ne tente pas de relancer automatiquement l’application. Le lien « Ouvrir Sessio » rejoint `/app/` avec les seuls trois codes de campagne valides.
+
+L’adresse initiale parvient à l’hébergeur. Ne pas y inclure de secret. Sur les pages de repli, le navigateur ne transmet pas de référent et le script retire les autres paramètres et le fragment de la barre d’adresse. Pour afficher un objectif, rouvrir le lien d’origine une fois connecté dans l’application.
+
+Pour contrôler ces pages localement avec Python, Playwright et Chromium installés, exécuter `python3 tests/app_links.py`. La variable facultative `CHROMIUM_EXECUTABLE` permet d’utiliser un Chromium existant. Les clics externes sont interceptés. Pour le contrôle manuel, ouvrir `/app/goal/?id=demo&utm_source=sessio&utm_medium=social&utm_campaign=demo` avec le serveur local. Vérifier la disparition de `id`, la conservation des trois codes vers `/app/` et leur absence sur les liens des boutiques.

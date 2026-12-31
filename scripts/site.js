@@ -11,9 +11,18 @@
     if (values.length !== 1 || !/^[a-z0-9_.-]{1,100}$/i.test(values[0])) continue;
     campaign.set(key, values[0].toLowerCase());
   }
-  if (campaign.size === 3) {
+  const publicQuery = campaign.size === 3 ? campaign.toString() : '';
+  if (document.body.hasAttribute('data-app-fallback') && (location.search || location.hash)) {
+    // Garder uniquement la campagne dans la barre d’adresse. Ne pas relancer
+    // la navigation ni recopier un identifiant d’objectif dans les liens.
+    const clean = new URL(location.href);
+    clean.search = publicQuery;
+    clean.hash = '';
+    history.replaceState(null, '', clean);
+  }
+  if (publicQuery) {
     document.querySelectorAll('a[href="/app/"]').forEach((link) => {
-      link.search = campaign.toString();
+      link.search = publicQuery;
     });
   }
 
