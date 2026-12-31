@@ -27,3 +27,9 @@ Si l’application ne s’ouvre pas, les chemins `/app/programs/`, `/app/perform
 L’adresse initiale parvient à l’hébergeur. Ne pas y inclure de secret. Sur les pages de repli, le navigateur ne transmet pas de référent et le script retire les autres paramètres et le fragment de la barre d’adresse. Pour afficher un objectif, rouvrir le lien d’origine une fois connecté dans l’application.
 
 Pour contrôler ces pages localement avec Python, Playwright et Chromium installés, exécuter `python3 tests/app_links.py`. La variable facultative `CHROMIUM_EXECUTABLE` permet d’utiliser un Chromium existant. Les clics externes sont interceptés. Pour le contrôle manuel, ouvrir `/app/goal/?id=demo&utm_source=sessio&utm_medium=social&utm_campaign=demo` avec le serveur local. Vérifier la disparition de `id`, la conservation des trois codes vers `/app/` et leur absence sur les liens des boutiques.
+
+## Vérification Android
+
+Dans Play Console, la vérification du 31 décembre 2026 pour `https://sessio.fr/app` demande une empreinte publique supplémentaire commençant par `76:BE:D1`. Les deux empreintes déjà présentes sont conservées pour les versions antérieures. Confirmer quelles versions les utilisent avant tout retrait. Le test local vérifie le contenu de la branche avec `python3 tests/assetlinks.py`.
+
+Après publication, contrôler que `https://sessio.fr/.well-known/assetlinks.json` répond directement en HTTPS avec un statut 200, le type JSON et les trois empreintes. Dans les détails de sessio.fr sous Liens profonds, demander un nouveau contrôle. Tester un lien depuis un message sur un appareil où Sessio vient de Google Play, puis sur un navigateur sans l’application. Une page de repli réussie ne valide pas l’ouverture native.
