@@ -1,25 +1,21 @@
-# sessio.fr
+# Site public de Sessio
 
-Version nettoyée prête à remplacer le repo complet.
+Site statique en français. Pour le tester en local, exécuter `python3 -m http.server 8000` à la racine du dépôt puis ouvrir [la page d’accueil](http://127.0.0.1:8000/). Le blog charge ses chapitres Markdown en JavaScript.
 
-## Pages incluses
+## Liens publics
 
-- `/` : page principale existante, conservée avec ajout des liens Blog / Contact / Confidentialité.
-- `/blog/` : blog Sessio avec articles Markdown.
-- `/contact/` : page support/contact.
-- `/confidentialite/` : politique de confidentialité pour App Store Connect.
+| Destination | Adresse à utiliser une fois le site publié |
+| --- | --- |
+| Site | https://sessio.fr/ |
+| Ouverture mobile et boutiques | https://sessio.fr/app/ |
+| Assistance | https://sessio.fr/contact/ |
+| Politique de confidentialité | https://sessio.fr/confidentialite/ |
+| Demande de suppression sans réinstallation | https://sessio.fr/suppression-compte/ |
 
-## URLs App Store Connect
+Les consoles des boutiques gèrent leurs propres liens, déclarations de confidentialité et tarifs. Une modification de ce dépôt ne change pas ces paramètres. Vérifier la réception des demandes à l’adresse d’assistance et les modalités de conservation avant mise en ligne.
 
-- URL d’assistance : `https://sessio.fr/contact/`
-- URL de confidentialité : `https://sessio.fr/confidentialite/`
+## Liens de campagne
 
-## Déploiement rapide
+Un lien tel que `https://sessio.fr/?utm_source=instagram&utm_medium=social&utm_campaign=demo` transmet les trois codes aux liens d’ouverture de l’app sur la même page. Utiliser uniquement des codes de campagne publics et communs à tous les destinataires. Ne jamais y inclure de coordonnées ou d’identifiants personnels.
 
-Remplacer le contenu du repo par ces fichiers, puis :
-
-```bash
-git add .
-git commit -m "feat: add blog contact and privacy pages"
-git push
-```
+Les paramètres ne sont ni stockés par le script du site, ni ajoutés aux adresses des boutiques. L’application déjà installée peut traiter un lien universel. Le passage par une boutique puis une nouvelle installation ne garantit aucune attribution. Les événements de clic de la page d’accueil restent locaux au navigateur en l’absence de collecteur.

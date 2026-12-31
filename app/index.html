@@ -1,51 +1,56 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ouvrir Sessio</title>
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #0a0a0a;
-      color: white;
-      font-family: Arial, sans-serif;
-      text-align: center;
-      padding: 24px;
-    }
-    .box { max-width: 420px; }
-    h1 { margin-bottom: 12px; }
-    p { color: #bbb; line-height: 1.5; }
-    a {
-      display: block;
-      margin-top: 14px;
-      padding: 14px 18px;
-      border-radius: 12px;
-      text-decoration: none;
-      font-weight: 700;
-    }
-    .play { background: #5eff9a; color: #000; }
-    .apple { background: #fff; color: #000; }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ouvrir ou télécharger Sessio</title>
+  <meta name="description" content="Retrouvez le carnet de musculation Sessio sur iPhone ou Android." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="canonical" href="https://sessio.fr/app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sessio.fr/app/" />
+  <meta property="og:title" content="Ouvrir ou télécharger Sessio" />
+  <meta property="og:description" content="Retrouvez le carnet de musculation Sessio sur iPhone ou Android." />
+  <meta property="og:image" content="https://sessio.fr/web-app-manifest-512x512.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="stylesheet" href="../blog/assets/blog.css" />
 </head>
 <body>
-  <div class="box">
-    <h1>Ouvrir Sessio</h1>
-    <p>Si Sessio est installé, ce lien peut ouvrir directement l’application.</p>
-
-    <a class="play"
-       href="https://play.google.com/store/apps/details?id=com.tymike94.sessio">
-      Télécharger sur Android
-    </a>
-
-    <a class="apple"
-       href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512">
-      Télécharger sur iPhone
-    </a>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Retour à l'accueil Sessio"><span class="brand-mark">S</span><span>Sessio<span class="accent">.</span></span></a>
+      <nav class="top-nav" aria-label="Navigation principale">
+        <a href="/">Accueil</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+        <a href="/confidentialite/">Confidentialité</a>
+        <a class="nav-cta" href="/#max">Sessio Max</a>
+      </nav>
+    </header>
+    <main>
+      <section class="legal-hero launch">
+        <p class="eyebrow">iPhone et Android</p>
+        <h1>Ouvrir Sessio</h1>
+        <p class="legal-subtitle">Si ton téléphone n’a pas ouvert Sessio, choisis ta boutique pour installer l’application ou la retrouver sur ton appareil.</p>
+        <div class="hero-actions store-actions">
+          <a class="btn-primary" href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" data-store="app_store" data-placement="app" rel="noreferrer">App Store · iPhone et iPad</a>
+          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" data-store="google_play" data-placement="app" rel="noreferrer">Google Play · Android</a>
+        </div>
+        <p class="note-box">Tu préfères utiliser un navigateur ? <a href="https://app.sessio.fr/" rel="noreferrer">Accéder à la version web</a>.</p>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>© <span id="year">2026</span> Sessio. Créé par un pratiquant, pour les pratiquants.</p>
+      <div>
+        <a href="/">Accueil</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+        <a href="/confidentialite/">Confidentialité</a>
+        <a href="/suppression-compte/">Supprimer mon compte</a>
+      </div>
+    </footer>
   </div>
+  <script src="/scripts/site.js" defer></script>
 </body>
 </html>

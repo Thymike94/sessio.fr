@@ -5,4 +5,5 @@
   <url><loc>https://sessio.fr/contact/</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
   <url><loc>https://sessio.fr/confidentialite/</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
   <url><loc>https://sessio.fr/app/</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://sessio.fr/suppression-compte/</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
