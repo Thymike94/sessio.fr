@@ -1,107 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Politique de confidentialité — Sessio</title>
-  <meta name="description" content="Politique de confidentialité de Sessio : données collectées, finalités, services utilisés, droits des utilisateurs et contact." />
-  <meta name="theme-color" content="#0a0a0a" />
-  <link rel="canonical" href="https://sessio.fr/confidentialite/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sessio.fr/confidentialite/" />
-  <meta property="og:title" content="Politique de confidentialité — Sessio" />
-  <meta property="og:description" content="Données collectées, finalités, services utilisés et droits des utilisateurs Sessio." />
-  <meta property="og:image" content="https://sessio.fr/web-app-manifest-512x512.png" />
-  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="../blog/assets/blog.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Politique de confidentialité · Sessio</title>
+  <meta name="description" content="Découvre comment Sessio utilise tes données, les limites de visibilité de ton profil, tes choix et tes droits.">
+  <link rel="canonical" href="https://sessio.fr/confidentialite/">
+  <meta name="theme-color" content="#101211">
+  <link rel="icon" type="image/png" href="/assets/v2/logo.png">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+  <script defer src="/assets/v2/site.js"></script>
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:url" content="https://sessio.fr/confidentialite/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Politique de confidentialité">
+  <meta property="og:description" content="Découvre comment Sessio utilise tes données, les limites de visibilité de ton profil, tes choix et tes droits.">
+  <meta property="og:image" content="https://sessio.fr/assets/v2/logo.png">
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Retour à l'accueil Sessio"><span class="brand-mark">S</span><span>Sessio<span class="accent">.</span></span></a>
-      <nav class="top-nav" aria-label="Navigation principale">
-        <a href="/">Accueil</a>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="masthead">
+    <div class="shell bar">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" alt="">Sessio</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="/#pendant">La séance</a>
+        <a href="/#progression">L’application</a>
+        <a href="/#max">Sessio MAX</a>
         <a href="/blog/">Blog</a>
-        <a href="/contact/">Contact</a>
-        <a href="/confidentialite/" aria-current="page">Confidentialité</a>
-        <a class="nav-cta" href="/app/">Ouvrir Sessio</a>
+        <a href="/#faq">FAQ</a>
       </nav>
-    </header>
-    <main>
-      <section class="legal-hero">
-        <p class="eyebrow">Sessio · Données personnelles</p>
-        <h1>Politique de confidentialité</h1>
-        <p class="legal-subtitle">Cette page explique comment Sessio utilise vos données, comment modifier vos choix et comment exercer vos droits.</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#statistiques">Gérer mes choix</a>
-          <a class="btn-secondary" href="/suppression-compte/">Supprimer mon compte</a>
-          <a class="btn-secondary" href="#droits">Exercer mes droits</a>
-        </div>
-      </section>
-      <section class="legal-grid" aria-label="Traitement des données">
-        <article class="legal-card">
-          <h2>Qui est responsable de vos données ?</h2>
-          <p>Thomas Pavesi EI est responsable du traitement des données de Sessio. Pour toute question, écrivez à <a href="mailto:pavesi.thomas@gmail.com">pavesi.thomas@gmail.com</a>.</p>
-          <p>Dernière mise à jour le <time datetime="2026-12-31">31 décembre 2026</time>.</p>
-        </article>
-        <article class="legal-card">
-          <h2>Votre compte et vos séances</h2>
-          <p>Pour fournir le service demandé, Sessio utilise vos informations de compte et les données des fonctionnalités que vous choisissez.</p>
-          <ul>
-            <li>Votre adresse e-mail et votre identifiant permettent de vous connecter et de retrouver vos données. Votre profil peut inclure un pseudo et une photo.</li>
-            <li>Vos programmes, exercices, séries, charges, répétitions, durées et dates de séance permettent d’afficher votre historique, vos records et votre progression.</li>
-            <li>Si vous utilisez le suivi corporel ou les fonctions de nutrition, les informations que vous saisissez, comme vos mesures ou vos repas, servent à afficher votre suivi personnel.</li>
-            <li>Si vous publiez une séance, un commentaire ou une image, le contenu partagé peut être visible par d’autres utilisateurs selon vos paramètres. Les liens entre comptes servent aux fonctions sociales.</li>
-          </ul>
-          <p>Les données techniques nécessaires au fonctionnement du service servent aussi à gérer les accès, prévenir les abus et résoudre les incidents. Les informations que vous communiquez à l’assistance servent à répondre à votre demande.</p>
-        </article>
-        <article class="legal-card" id="statistiques">
-          <h2>Statistiques d’utilisation facultatives</h2>
-          <p>Sur mobile, si vous donnez votre accord, Sessio utilise Google Analytics pour Firebase pour comprendre comment les utilisateurs découvrent l’application, commencent une séance et accèdent aux offres Sessio MAX.</p>
-          <p>Les événements peuvent indiquer les écrans consultés, les actions réalisées, la campagne d’origine et les étapes d’un achat. Un identifiant de compte peut relier ces événements à votre profil. Les événements peuvent être analysés dans BigQuery, un service de Google.</p>
-          <p>Lorsqu’un lien de campagne ouvre l’application, celle-ci peut mémoriser sur l’appareil les références de la première et de la dernière campagne. L’envoi des statistiques à Analytics dépend de votre accord.</p>
-          <div class="note-box">Pour accepter, refuser ou retirer votre accord, ouvrez « Réglages », puis « Confidentialité et données » et modifiez « Statistiques d’utilisation ». Vous pouvez continuer à utiliser votre carnet après un refus.</div>
-        </article>
-        <article class="legal-card">
-          <h2>E-mails et notifications</h2>
-          <p>Sessio utilise Brevo pour la gestion des e-mails. Selon votre utilisation, les informations transmises peuvent inclure votre e-mail, votre pseudo, votre langue, votre formule, la fin de votre essai, le nombre de séances, la date de la dernière séance et vos préférences de communication.</p>
-          <p>Dans « Réglages », la rubrique « E-mails Sessio » permet de gérer les récapitulatifs et les conseils. Les offres commerciales et les nouveautés nécessitent un accord distinct, modifiable via « Offres &amp; nouveautés Sessio ».</p>
-          <p>Si vous autorisez les notifications, Sessio peut utiliser un identifiant technique de votre appareil pour envoyer des rappels. Vous pouvez les désactiver dans les réglages du téléphone.</p>
-        </article>
-        <article class="legal-card">
-          <h2>Achats et abonnements</h2>
-          <p>Apple gère les achats intégrés sur l’App Store et Google ceux effectués sur Google Play. Pour vérifier ou restaurer votre accès à Sessio MAX, Sessio traite les références de transaction, l’offre choisie et son état de validité. Ces boutiques ne communiquent pas à Sessio votre numéro de carte complet.</p>
-          <p>Le prix et les conditions applicables figurent dans votre boutique au moment de l’achat. Pour gérer le renouvellement, consultez <a href="https://support.apple.com/fr-fr/118428">l’assistance Apple</a> ou <a href="https://support.google.com/googleplay/answer/7018481?hl=fr">l’aide Google Play</a>.</p>
-        </article>
-        <article class="legal-card">
-          <h2>Prestataires et conservation</h2>
-          <p>En complément des services mentionnés ci-dessus, Sessio utilise Firebase de Google pour l’authentification, les données enregistrées dans Firestore, le stockage de fichiers, les fonctions serveur et les notifications. Sessio ne vend pas vos données personnelles.</p>
-          <p>Vos données de compte et votre historique sont conservés pendant la durée d’utilisation du service. Après suppression, certaines informations peuvent être conservées le temps nécessaire au respect d’une obligation légale, au traitement d’un litige ou à la prévention d’un abus.</p>
-          <p>Les utilisateurs mineurs doivent obtenir l’accord de leur représentant légal lorsque celui-ci est requis.</p>
-        </article>
-        <article class="legal-card" id="droits">
-          <h2>Vos droits et la suppression du compte</h2>
-          <p>Vous pouvez demander l’accès à vos données, leur rectification ou leur effacement. Vous pouvez aussi, selon les conditions applicables, demander leur portabilité, limiter leur traitement ou vous y opposer. Vous pouvez retirer votre consentement à tout moment pour les traitements qui en dépendent.</p>
-          <p>Écrivez à <a href="mailto:pavesi.thomas@gmail.com?subject=Confidentialit%C3%A9%20Sessio">pavesi.thomas@gmail.com</a> en précisant votre demande. Vous pouvez aussi adresser une réclamation à la <a href="https://www.cnil.fr/fr/mes-demarches/les-droits-pour-maitriser-vos-donnees-personnelles">CNIL</a>.</p>
-          <div class="hero-actions">
-            <a class="btn-primary" href="/suppression-compte/">Supprimer mon compte et mes données</a>
-            <a class="btn-secondary" href="/contact/">Contacter l’assistance</a>
-          </div>
-        </article>
-      </section>
-    </main>
-    <footer class="footer">
-      <p>© <span id="year">2026</span> Sessio. Créé par un pratiquant, pour les pratiquants.</p>
-      <div>
-        <a href="/">Accueil</a>
+      <a href="/#telecharger" class="button download">Télécharger <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="Menu de navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" class="article">
+    <p class="kicker">Sessio · Données personnelles</p>
+    <h1>Politique de confidentialité</h1>
+    <p class="lead">Cette page explique ce que Sessio enregistre, qui peut voir tes données et comment les modifier ou les supprimer.</p>
+    <p class="meta">Mise à jour le <time datetime="2027-01-01">1<sup>er</sup> janvier 2027</time> · Application mobile, version web et site sessio.fr</p>
+
+    <aside class="notice" aria-label="Visibilité de ton profil">
+      <p><strong>Qui peut lire ton profil aujourd’hui ?</strong></p>
+      <p>Pour que les anciennes versions de Sessio fonctionnent encore, les comptes connectés peuvent techniquement lire ta fiche de profil complète, même si l’application n’en affiche qu’une partie. Selon les champs renseignés, elle peut contenir ton e-mail, ta date de naissance, ta taille, ton poids, ton objectif, tes contacts Sessio et des informations sur ton abonnement.</p>
+      <p>« Profil privé » te permet de valider les demandes de suivi. Ce réglage ne bloque pas cet accès à la fiche. Évite d’y inscrire des informations sensibles. Tu peux <a href="#droits">demander la suppression de certains champs</a>.</p>
+    </aside>
+    <nav aria-label="Accès rapide">
+      <ul>
+        <li><a href="#donnees">Informations enregistrées et usages</a></li>
+        <li><a href="#statistiques">Statistiques, e-mails et notifications</a></li>
+        <li><a href="#partages">Partages et anciens liens de téléchargement</a></li>
+        <li><a href="#prestataires">Prestataires et transferts internationaux</a></li>
+        <li><a href="#conservation">Durées de conservation</a></li>
+        <li><a href="#droits">Exercer mes droits</a> ou <a href="/suppression-compte/">supprimer mon compte</a></li>
+      </ul>
+    </nav>
+
+    <h2 id="donnees">Pourquoi utiliser tes données ?</h2>
+    <p><strong>Thomas Pavesi EI</strong> est responsable du traitement des données de Sessio. Tu peux lui écrire à <a href="mailto:pavesi.thomas@gmail.com">pavesi.thomas@gmail.com</a>.</p>
+    <h3>Fournir le service demandé</h3>
+    <p>La base légale est l’exécution du contrat pour les opérations nécessaires au fonctionnement des services que tu choisis.</p>
+    <ul>
+      <li><strong>Connexion et profil.</strong> Ton identifiant, ton e-mail et les informations fournies par ton mode de connexion servent à retrouver ton compte. Ton pseudo t’identifie dans Sessio. Tu peux compléter ta fiche avec une photo, une biographie et tes préférences d’entraînement.</li>
+      <li><strong>Carnet.</strong> Tes programmes, dates, exercices, séries, charges, répétitions, durées et sorties de course alimentent ton planning, ton historique, tes records et tes bilans. Selon tes choix, Sessio utilise aussi ces données pour suggérer une progression ou adapter tes rappels.</li>
+      <li><strong>Suivi facultatif.</strong> Les mesures corporelles, objectifs, aliments, recettes et repas que tu saisis permettent de calculer des tendances ou des totaux. Si tu ne les renseignes pas, les calculs correspondants seront limités. Tu peux utiliser le carnet de musculation sans tenir de journal alimentaire.</li>
+      <li><strong>Sessio MAX.</strong> La formule, les dates de l’essai, les références de transaction, les justificatifs d’achat et leur état servent à vérifier ou restaurer tes droits. Les boutiques traitent le paiement. Sessio ne reçoit pas ton numéro de carte complet.</li>
+    </ul>
+    <p>Certaines mesures, notamment lorsqu’on les rapproche d’autres informations, peuvent <a href="https://www.cnil.fr/fr/quest-ce-ce-quune-donnee-de-sante" rel="noreferrer">révéler un état de santé</a>. Leur traitement demande alors une justification supplémentaire au titre de l’article 9 du RGPD, par exemple un consentement explicite et spécifique. L’accord donné pour les statistiques ne couvre pas cet usage. Évite de saisir des informations médicales dans les notes ou les recherches.</p>
+
+    <h3>Sécurité, assistance et obligations légales</h3>
+    <p>Sessio a un intérêt légitime à protéger les comptes, prévenir les abus et résoudre les incidents. Les services techniques peuvent utiliser l’adresse IP, les informations sur l’appareil, les contrôles d’intégrité et les journaux d’erreur. Quand tu écris à l’assistance, ton adresse, ton message et les pièces jointes permettent de répondre à ta demande. Les obligations légales applicables peuvent imposer de conserver certains justificatifs ou de répondre aux demandes d’exercice des droits.</p>
+
+    <h2 id="statistiques">Tes choix dans l’application</h2>
+    <p>Dans Sessio 2.0, ouvre <strong>Réglages</strong>, puis <strong>Compte et données</strong>. Les libellés peuvent varier sur une ancienne version.</p>
+    <h3>Statistiques d’utilisation</h3>
+    <p>Sur mobile, Google Analytics pour Firebase reçoit des statistiques facultatives avec ton consentement. Les événements peuvent concerner les écrans ouverts, les actions réalisées, la campagne d’origine, les étapes de l’essai ou de l’achat, le type d’accès et une tranche de nombre de séances. Un identifiant de compte peut relier ces événements entre eux. Ils peuvent être analysés dans BigQuery de Google.</p>
+    <p>Tu peux refuser ou retirer ton accord avec « Statistiques d’utilisation » sur chaque appareil et continuer à utiliser ton carnet. Ce choix est enregistré localement. Un lien de campagne peut aussi laisser sur ton appareil les références de la première et de la dernière campagne, indépendamment de l’envoi à Analytics.</p>
+
+    <h3>E-mails et notifications</h3>
+    <ul>
+      <li><strong>« Sessio Weekly &amp; conseils »</strong> règle les récapitulatifs et les informations de service. Cette option peut être activée par défaut. Les messages nécessaires à ta connexion restent distincts.</li>
+      <li><strong>« Offres &amp; nouveautés Sessio »</strong> correspond au consentement aux e-mails commerciaux. Tu peux le retirer séparément.</li>
+      <li>Dans <strong>Notifications</strong>, « Notifications utiles » permet de couper les alertes ou de régler les catégories. Si tu les autorises, Sessio utilise notamment un identifiant technique d’appareil pour les rappels, les bilans et les invitations. Tu peux aussi retirer l’autorisation du système. Les alertes peuvent apparaître sur l’écran verrouillé.</li>
+    </ul>
+
+    <h2 id="partages">Qui peut voir tes activités ?</h2>
+    <p>Les règles de la base de données réservent la lecture de tes séances terminées et de tes records personnels à ton compte. Ton profil peut toutefois contenir certaines informations d’activité, comme le nombre de séances ou la date de la dernière. La limite de confidentialité de la fiche de profil est expliquée en haut de cette page.</p>
+    <p>Si tu partages un programme ou un modèle de séance, son destinataire peut en garder une copie. Les membres d’une équipe peuvent accéder aux contenus publiés pour elle. Les demandes de suivi et les invitations impliquent un échange d’identifiants entre comptes.</p>
+    <p><strong>Certains anciens liens de téléchargement peuvent toujours fonctionner</strong> pour les personnes qui les possèdent, y compris après un changement de visibilité. Pour signaler une photo ou un fichier concerné, <a href="/contact/">contacte l’assistance</a> en décrivant le contenu, sans publier le lien.</p>
+
+    <h2 id="prestataires">Prestataires et transferts</h2>
+    <p>Selon les fonctions utilisées, les destinataires peuvent comprendre les services suivants.</p>
+    <ul>
+      <li><strong>Google Firebase</strong> traite la connexion, la base Firestore, les fichiers, les fonctions serveur, les contrôles de sécurité et les notifications. Apple intervient dans la livraison des notifications sur iPhone. Google ou Apple peuvent aussi être ton fournisseur de connexion.</li>
+      <li><strong>Brevo</strong> gère les e-mails et leurs préférences. Les informations transmises peuvent inclure ton adresse, ton identifiant, ton pseudo, ta langue, ta formule, la fin de ton essai, le nombre de séances et la date de la dernière. L’assistance utilise Gmail pour les échanges par e-mail.</li>
+      <li><strong>Apple et Google Play</strong> gèrent les achats mobiles. Si un achat web a été effectué via Stripe, ce prestataire traite les informations de paiement correspondantes.</li>
+      <li><strong>Open Food Facts</strong> peut recevoir du serveur le code-barres ou les mots recherchés pour identifier un aliment. La dictée dépend du clavier et des réglages de ton appareil. Le chargement de certaines images distantes, notamment via Unsplash, peut transmettre aux hébergeurs ton adresse IP.</li>
+    </ul>
+    <p>Certains traitements ont lieu en dehors de l’Espace économique européen. <a href="https://firebase.google.com/support/privacy" rel="noreferrer">Google indique notamment</a> que Firebase Authentication fonctionne aux États-Unis. Les garanties applicables dépendent du prestataire et de la destination. Elles peuvent relever d’une décision d’adéquation ou de clauses contractuelles types. Consulte les <a href="https://firebase.google.com/terms/data-processing-terms" rel="noreferrer">conditions Firebase</a> ou <a href="#droits">demande une copie des garanties applicables</a> à ton cas.</p>
+
+    <h3>Lorsque tu visites sessio.fr</h3>
+    <p>Le site de présentation se distingue de l’application web. Sur la page d’accueil, le navigateur enregistre en mémoire l’affichage et les clics des boutons de téléchargement. Les liens qui ouvrent Sessio peuvent reprendre trois indications de campagne, la source, le support et le nom de la campagne. Les liens vers les boutiques n’y ajoutent pas ces paramètres. L’hébergeur du site peut conserver des journaux de connexion, dont l’adresse IP, pour sécuriser le service.</p>
+
+    <h2 id="conservation">Combien de temps ?</h2>
+    <ul>
+      <li><strong>Compte et carnet.</strong> Le profil, les séances et tes autres suivis restent associés au compte tant que tu les conserves. La fin de l’essai ou de l’abonnement ne déclenche pas leur suppression. <a href="/suppression-compte/">La suppression du compte</a> peut nécessiter un traitement complémentaire pour certains contenus.</li>
+      <li><strong>Connexion.</strong> D’après <a href="https://firebase.google.com/support/privacy" rel="noreferrer">Firebase Authentication</a>, les adresses IP de connexion sont journalisées quelques semaines. Pour les autres données d’authentification, Google annonce un délai pouvant atteindre 180 jours après le lancement de la suppression, sauvegardes comprises. Ce délai concerne ce service précis.</li>
+      <li><strong>Recherche alimentaire.</strong> Le serveur peut réutiliser les résultats d’une recherche pendant sept jours et les fiches produits pendant trente jours. Ces délais servent à actualiser les résultats et ne constituent pas une date d’effacement automatique.</li>
+      <li><strong>Statistiques et communications.</strong> Le retrait du consentement arrête les nouveaux traitements concernés. Les données déjà recueillies suivent les durées propres aux outils utilisés. Une fiche de contact désactivée peut subsister chez Brevo. Les choix locaux peuvent rester sur l’appareil jusqu’à leur remplacement ou à l’effacement des données locales.</li>
+      <li><strong>Achats et assistance.</strong> Les registres de transactions sont séparés du carnet. Les justificatifs, échanges et traces nécessaires peuvent être conservés pour traiter une demande, vérifier un achat, prévenir un abus ou défendre un droit, selon la durée nécessaire à cette finalité et les obligations légales applicables.</li>
+    </ul>
+
+    <h2 id="droits">Exercer tes droits</h2>
+    <p>Tu peux demander une copie de tes données, leur rectification ou leur effacement. Selon les conditions applicables, tu peux aussi obtenir leur portabilité, demander une limitation du traitement ou t’opposer aux traitements fondés sur l’intérêt légitime. Tu peux t’opposer à la prospection et retirer à tout moment un consentement pour l’avenir.</p>
+    <p>Écris à <a href="mailto:pavesi.thomas@gmail.com?subject=Confidentialit%C3%A9%20Sessio">pavesi.thomas@gmail.com</a> en précisant ta demande. En cas de doute raisonnable, nous pouvons te demander des éléments pour vérifier que le compte t’appartient. N’envoie jamais ton mot de passe ni un code de connexion.</p>
+    <p>Le délai de réponse est en principe d’un mois à compter de la réception. Si la complexité ou le nombre de demandes le justifie, ce délai peut être prolongé de deux mois. Dans ce cas, tu dois être informé du report et de ses motifs au cours du premier mois.</p>
+    <p>Si tu es mineur, demande l’accord de ton représentant légal lorsque celui-ci est requis. Pour en savoir plus, consulte <a href="https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre3" rel="noreferrer">les droits prévus par le RGPD</a>. Tu peux également <a href="https://www.cnil.fr/fr/agir/saisir-la-cnil" rel="noreferrer">déposer une réclamation auprès de la CNIL</a>.</p>
+    <p><a class="button" href="/suppression-compte/">Supprimer mon compte et mes données</a></p>
+  </main>
+  <footer class="footer">
+    <div class="shell foot">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" loading="lazy" alt="">Sessio</a>
+      <div class="footlinks">
+        <a href="/app/">Ouvrir Sessio</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
         <a href="/confidentialite/">Confidentialité</a>
         <a href="/suppression-compte/">Supprimer mon compte</a>
       </div>
-    </footer>
-  </div>
-  <script src="/scripts/site.js" defer></script>
+      <small>© 2027 Sessio</small>
+    </div>
+  </footer>
 </body>
 </html>
