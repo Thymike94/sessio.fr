@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+  <title>Le carnet de Sessio</title><link>https://sessio.fr/blog/</link><language>fr-FR</language>
+  <atom:link href="https://sessio.fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Les guides pratiques de Sessio et le journal de Tymike94.</description>
+  <item><title>Chapitre 13 — Pourquoi j’ai choisi Sessio MAX</title><link>https://sessio.fr/blog/chapitre-13-pourquoi-j-ai-choisi-sessio-max/</link><guid>https://sessio.fr/blog/chapitre-13-pourquoi-j-ai-choisi-sessio-max/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>J’ai hésité à garder l’offre à vie. En préparant la V2, il a aussi fallu décider à quel moment parler d’abonnement à quelqu’un qui vient juste de finir sa séance.</description></item>
+  <item><title>Chapitre 12 — Les widgets en Black et Cream</title><link>https://sessio.fr/blog/chapitre-12-les-widgets-en-black-et-cream/</link><guid>https://sessio.fr/blog/chapitre-12-les-widgets-en-black-et-cream/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>J’aimais bien mon tableau de bord. Puis j’ai activé les widgets Nutrition et Objectifs ensemble. D’un coup, je voyais tout en double.</description></item>
+  <item><title>Chapitre 11 — Une coche pour lancer le chrono</title><link>https://sessio.fr/blog/chapitre-11-une-coche-pour-lancer-le-chrono/</link><guid>https://sessio.fr/blog/chapitre-11-une-coche-pour-lancer-le-chrono/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Je voulais alléger l’écran de séance tout en gardant les réglages qui servent quand la salle est pleine. Le biset est un bon moyen de voir si on s’en est bien sorti.</description></item>
+  <item><title>Chapitre 10 — Le bug de la séance qui revenait</title><link>https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/</link><guid>https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.</description></item>
+  <item><title>Que noter dans ton carnet de musculation entre deux séries ?</title><link>https://sessio.fr/blog/carnet-musculation/</link><guid>https://sessio.fr/blog/carnet-musculation/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Musculation</category>
+    <description>Trois séries de tirage, une poulie occupée et un changement de charge. Voici comment garder une trace utile de ce que tu as vraiment fait.</description></item>
+  <item><title>Comment suivre ta progression en musculation quand les chiffres se contredisent</title><link>https://sessio.fr/blog/suivre-progression-musculation/</link><guid>https://sessio.fr/blog/suivre-progression-musculation/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Musculation</category>
+    <description>Une répétition gagnée, un volume en baisse. Compare quatre lundis au développé couché pour comprendre ce que chaque chiffre raconte.</description></item>
+  <item><title>Comment chronométrer tes temps de repos en musculation ?</title><link>https://sessio.fr/blog/temps-repos-musculation/</link><guid>https://sessio.fr/blog/temps-repos-musculation/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Musculation</category>
+    <description>Comment 90 secondes de repos deviennent 2 min 05 entre deux séries, et comment régler le chrono pour retrouver tes repères.</description></item>
+  <item><title>Comment noter un biset ou un triset sans perdre une série ?</title><link>https://sessio.fr/blog/biset-triset/</link><guid>https://sessio.fr/blog/biset-triset/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Musculation</category>
+    <description>Trois séries de tirage, deux de curl. Organise le groupe, coche les mouvements au bon moment et retrouve ta place après une interruption.</description></item>
+  <item><title>Quels kilos noter pour des tractions lestées ou assistées ?</title><link>https://sessio.fr/blog/poids-du-corps-lest/</link><guid>https://sessio.fr/blog/poids-du-corps-lest/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Musculation</category>
+    <description>Distingue ton poids, le lest et l’assistance avec quatre exemples de saisie. Vérifie aussi le volume d’une série réalisée par côté.</description></item>
+  <item><title>Comment planifier ta semaine de musculation quand tes horaires changent</title><link>https://sessio.fr/blog/planifier-semaine-musculation/</link><guid>https://sessio.fr/blog/planifier-semaine-musculation/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Organisation</category>
+    <description>Un lundi fixe, des jeudis variables et un samedi sur deux. Programme sept rendez-vous en trois réglages et déplace les imprévus.</description></item>
+  <item><title>Calculer ton allure de course et la convertir en km/h</title><link>https://sessio.fr/blog/calculer-allure-course/</link><guid>https://sessio.fr/blog/calculer-allure-course/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Course</category>
+    <description>De 7,5 km en 41 min 15 s à 5 min 30 s au kilomètre. Refais le calcul, retrouve la vitesse sur tapis et vérifie la moyenne de deux tronçons.</description></item>
+  <item><title>Un carnet de course que tu pourras relire dans un mois</title><link>https://sessio.fr/blog/carnet-course-a-pied/</link><guid>https://sessio.fr/blog/carnet-course-a-pied/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Course</category>
+    <description>Quatre sorties, une pause au portail et deux tours du parc à comparer. Voici les quelques détails à noter pour comprendre tes chronos un mois plus tard.</description></item>
+  <item><title>Musculation et course à pied dans la même semaine</title><link>https://sessio.fr/blog/musculation-et-course/</link><guid>https://sessio.fr/blog/musculation-et-course/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Organisation</category>
+    <description>Deux séances en salle et deux sorties à pied tiennent-elles dans ton agenda ? Compte les trajets, programme les répétitions et déplace une séance isolée.</description></item>
+  <item><title>Comment saisir les bonnes portions dans ton journal nutritionnel ?</title><link>https://sessio.fr/blog/journal-nutrition/</link><guid>https://sessio.fr/blog/journal-nutrition/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Nutrition</category>
+    <description>Un pot de 125 g, une étiquette pour 100 g et un dîner déjà compté. Vérifie les unités, relis ta dictée et repère les doublons dans le journal.</description></item>
+  <item><title>Préparer les repas de la semaine avec deux recettes et une liste de courses</title><link>https://sessio.fr/blog/preparer-repas-semaine/</link><guid>https://sessio.fr/blog/preparer-repas-semaine/</guid>
+    <pubDate>Fri, 01 Jan 2027 00:00:00 GMT</pubDate><category>Nutrition</category>
+    <description>Deux recettes et six repas suffisent pour apprendre à calculer tes courses, ajuster une quantité quand le planning change et noter ta part du plat.</description></item>
+  <item><title>Chapitre 09 — Pourquoi je documente la création de Sessio</title><link>https://sessio.fr/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/</link><guid>https://sessio.fr/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/</guid>
+    <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>J’ai envie de pouvoir relire mes choix quand j’aurai changé d’avis. Ce journal sert aussi à montrer ce qu’un retour de la salle change dans l’appli.</description></item>
+  <item><title>Chapitre 08 — Où en sont Android, le web et iOS ?</title><link>https://sessio.fr/blog/chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui/</link><guid>https://sessio.fr/blog/chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui/</guid>
+    <pubDate>Thu, 14 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Le 14 mai 2026, je fais le point sur ce qu’on peut déjà essayer et les étapes encore en cours pour les versions mobiles.</description></item>
+  <item><title>Chapitre 07 — Les galères techniques qui font grandir le projet</title><link>https://sessio.fr/blog/chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet/</link><guid>https://sessio.fr/blog/chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet/</guid>
+    <pubDate>Tue, 12 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Un écran de paiement qui s’ouvre, une connexion Google qui revient au bon endroit, un fichier iOS généré… Comment savoir qu’on a vraiment fini le boulot ?</description></item>
+  <item><title>Chapitre 06 — Gratuit, Pro et essai sans carte</title><link>https://sessio.fr/blog/chapitre-06-gratuit-pro-et-essai-sans-carte/</link><guid>https://sessio.fr/blog/chapitre-06-gratuit-pro-et-essai-sans-carte/</guid>
+    <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Si tu prépares ton programme le dimanche et que tu reprends la salle plus tard, quand faut-il lancer tes quatorze jours d’essai ?</description></item>
+  <item><title>Chapitre 05 — Mettre Sessio en ligne et le rendre accessible</title><link>https://sessio.fr/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/</link><guid>https://sessio.fr/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/</guid>
+    <pubDate>Sun, 10 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Quelqu’un te demande où essayer ton appli. Tu lui donnes une adresse. Tout ce qui se passe après ce clic fait déjà partie de Sessio.</description></item>
+  <item><title>Chapitre 04 — Le cœur de Sessio, c’est la séance</title><link>https://sessio.fr/blog/chapitre-04-le-coeur-de-sessio-la-seance/</link><guid>https://sessio.fr/blog/chapitre-04-le-coeur-de-sessio-la-seance/</guid>
+    <pubDate>Sat, 09 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Un retour sur le chrono de récupération m’a rappelé une habitude toute bête. Entre deux séries, on quitte souvent l’appli.</description></item>
+  <item><title>Chapitre 03 — Apprendre à construire en construisant</title><link>https://sessio.fr/blog/chapitre-03-apprendre-a-construire-en-construisant/</link><guid>https://sessio.fr/blog/chapitre-03-apprendre-a-construire-en-construisant/</guid>
+    <pubDate>Fri, 08 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Ajouter une photo à un programme m’a obligé à regarder ce qui se passe entre le choix du fichier et le moment où je retrouve ma couverture sur un autre écran.</description></item>
+  <item><title>Chapitre 02 — Faire simple au lieu de faire gros</title><link>https://sessio.fr/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/</link><guid>https://sessio.fr/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/</guid>
+    <pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Entre deux séries, je veux voir ce que je viens de faire et ce qu’il me reste. Pour décider où ranger le reste, je pars de ce moment-là.</description></item>
+  <item><title>Chapitre 01 — Pourquoi j’ai commencé Sessio</title><link>https://sessio.fr/blog/chapitre-01-pourquoi-j-ai-commence-sessio/</link><guid>https://sessio.fr/blog/chapitre-01-pourquoi-j-ai-commence-sessio/</guid>
+    <pubDate>Wed, 06 May 2026 00:00:00 GMT</pubDate><category>Coulisses</category>
+    <description>Dix reps sur la première série, d’accord. Et sur les deux suivantes ? C’est en cherchant un carnet que j’aurais envie de sortir à chaque séance que j’ai lancé Sessio.</description></item>
+</channel></rss>

@@ -1,99 +1,40 @@
 # Chapitre 05 — Mettre Sessio en ligne et le rendre accessible
 
-Créer une app dans son coin, c’est déjà un gros morceau.
+Si je dois être à côté de toi pour t’expliquer sur quel bouton appuyer, c’est assez facile de te faire essayer Sessio.
 
-Mais il y a un moment où il faut sortir du mode “projet” et commencer à penser “accès réel”.
+Je peux même rattraper une mauvaise indication au passage. Tu commences à ouvrir la mauvaise page, je te montre l’autre et on continue. À la fin, on a l’impression que tout s’est bien passé.
 
-Comment les gens trouvent Sessio ?
+Maintenant, imagine que je t’aie juste envoyé le lien. Tu es chez toi, tu l’ouvres sur ton téléphone et je suis à la salle. Tu fais comment ?
 
-Comment ils l’ouvrent ?
+## Deux adresses qui se ressemblent beaucoup
 
-Comment ils l’installent ?
+J’ai pris le domaine sessio.fr pour que le projet ait une adresse facile à retenir. Sur cette page, j’ai envie que tu comprennes rapidement à quoi sert Sessio, à qui ça s’adresse et ce que tu peux faire gratuitement.
 
-Est-ce que ça marche sur Android ? Sur iPhone ? Sur le web ?
+Pour te connecter et retrouver ton carnet depuis un navigateur, c’est app.sessio.fr.
 
-C’est là que le projet devient plus concret, mais aussi plus complexe.
+Quand tu passes ton temps à travailler sur les deux, ça te semble limpide. Quand tu viens d’ajouter une icône sur ton écran d’accueil et que tu te retrouves devant une présentation de l’appli alors que tu voulais attaquer ta séance, ça l’est déjà beaucoup moins.
 
-## Le rôle de sessio.fr
+**L’endroit où le lien t’emmène fait partie de l’expérience.**
 
-Le domaine sessio.fr est devenu une pièce importante du projet.
+## Sur iPhone, comment faire en attendant ?
 
-Ce n’est pas juste une adresse. C’est la porte d’entrée.
+Le parcours pour distribuer une application sur l’App Store demande du temps. Je voulais qu’on puisse déjà essayer Sessio depuis un navigateur.
 
-Le site doit expliquer rapidement ce qu’est Sessio : une app française de musculation, créée par un pratiquant pour les pratiquants, gratuite sur l’essentiel, sans pub, avec une logique de suivi simple.
+C’est là qu’intervient la PWA. Derrière ces trois lettres, ce qui m’intéressait, c’était une manip assez concrète. Sur iPhone, tu ouvres la version web dans Safari. Dans le menu de partage, tu peux l’ajouter à l’écran d’accueil. Tu obtiens une icône que tu peux toucher avant ta séance.
 
-Il doit aussi rassurer.
+Pour que ça ait du sens, il faut que l’icône soit reconnaissable, que la bonne page s’ouvre et que la connexion fonctionne encore quand tu passes par là. Il y a un petit fichier de configuration qui indique notamment le nom, les icônes et l’adresse de départ de l’application web. Je n’aurais jamais cru avoir autant de questions à me poser sur une icône.
 
-Quand quelqu’un tombe sur une app indépendante, il doit comprendre que ce n’est pas un truc abandonné ou bricolé à moitié. Il doit sentir qu’il y a une vraie intention derrière.
+## Ce que je veux voir quand je teste un lien
 
-## Le web et la PWA
+J’essaie de partir de la situation de quelqu’un qui n’a rien sous la main.
 
-Je voulais que Sessio puisse exister aussi sur le web.
+- Il découvre Sessio sur le site et ouvre la version web.
+- Il se connecte et prépare une séance.
+- Il ferme le navigateur et revient par l’icône.
+- Il retrouve ce qu’il avait préparé.
 
-Pas seulement comme une vitrine, mais comme une vraie app utilisable depuis un navigateur, avec la possibilité de l’installer sur l’écran d’accueil, notamment sur iPhone.
+Sur Android et iOS, les boutiques ajoutent leur propre parcours, avec les versions de test, la signature et les validations. J’en reparlerai, parce qu’il y a de quoi écrire.
 
-C’est un choix important, parce que sur iOS, l’accès à l’App Store demande plus d’étapes, plus de validations, plus de contraintes. La PWA permet de rendre l’app disponible plus vite, sans attendre que tout le parcours Apple soit terminé.
+Et si tu tombes ici avant même d’avoir ouvert l’appli, tu vois aussi pourquoi je tenais à ce blog. J’aime bien pouvoir expliquer moi-même ce que j’essaie de faire avec Sessio, y compris les morceaux encore en chantier.
 
-Mais là aussi, ce n’est pas magique.
-
-Il faut gérer les domaines, les redirections, les fichiers de configuration, les icônes, le manifest, le comportement mobile, les liens entre sessio.fr et app.sessio.fr.
-
-Un détail mal réglé peut casser une connexion ou créer une expérience bizarre.
-
-## Android, iOS, web : trois mondes à respecter
-
-Android a ses propres règles.
-
-Google Play a ses propres tests, ses histoires de comptes de test, de modes de paiement, de production, de validation.
-
-Le web a ses propres contraintes : navigateur, stockage, responsive, compatibilité.
-
-iOS a encore un autre niveau : certificats, compte développeur Apple, App Store Connect, build, IPA, Transporter.
-
-Quand tu regardes ça de l’extérieur, tu peux croire qu’une app est “prête” quand le code fonctionne.
-
-En réalité, le code qui fonctionne est seulement une partie du chemin.
-
-Il faut ensuite que l’app puisse être distribuée correctement.
-
-## Le moment où l’app devient réelle
-
-Il y a une différence psychologique entre “j’ai un projet sur mon ordinateur” et “quelqu’un peut aller sur sessio.fr et tester”.
-
-Le deuxième cas te met face au réel.
-
-Ton message doit être clair.
-
-Ton bouton doit marcher.
-
-Ton onboarding doit être compréhensible.
-
-Ton app doit charger.
-
-Ton système d’authentification doit suivre.
-
-Tes pages doivent donner envie.
-
-Et si quelqu’un ouvre sur téléphone, tout doit rester propre.
-
-C’est à ce moment-là que tu vois que le produit, ce n’est pas seulement l’app. C’est tout le chemin autour de l’app.
-
-## Pourquoi le blog arrive maintenant
-
-Ce blog fait partie de cette logique.
-
-Je ne veux pas seulement avoir une page qui dit “voici Sessio”.
-
-Je veux aussi raconter comment le projet se construit.
-
-Parce qu’une app indépendante a une force que les grosses apps n’ont pas toujours : on peut voir la personne derrière.
-
-On peut comprendre les choix.
-
-On peut suivre l’évolution.
-
-On peut voir les galères et les améliorations.
-
-Pour moi, c’est cohérent avec Sessio : une app créée par un pratiquant, pas par une structure froide qui balance une landing page et disparaît.
-
-Rendre Sessio accessible, ce n’est donc pas seulement mettre l’app en ligne. C’est aussi rendre le projet lisible.
+**Tymike94**

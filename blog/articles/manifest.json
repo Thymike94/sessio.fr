@@ -1,130 +1,244 @@
 {
   "articles": [
     {
+      "slug": "carnet-musculation",
+      "title": "Que noter dans ton carnet de musculation entre deux séries ?",
+      "excerpt": "Trois séries de tirage, une poulie occupée et un changement de charge. Voici comment garder une trace utile de ce que tu as vraiment fait.",
+      "date": "2027-01-01",
+      "category": "Musculation",
+      "image": "seance",
+      "file": "carnet-musculation.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "suivre-progression-musculation",
+      "title": "Comment suivre ta progression en musculation quand les chiffres se contredisent",
+      "excerpt": "Une répétition gagnée, un volume en baisse. Compare quatre lundis au développé couché pour comprendre ce que chaque chiffre raconte.",
+      "date": "2027-01-01",
+      "category": "Musculation",
+      "image": "bilan",
+      "file": "suivre-progression-musculation.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "temps-repos-musculation",
+      "title": "Comment chronométrer tes temps de repos en musculation ?",
+      "excerpt": "Comment 90 secondes de repos deviennent 2 min 05 entre deux séries, et comment régler le chrono pour retrouver tes repères.",
+      "date": "2027-01-01",
+      "category": "Musculation",
+      "image": "seance",
+      "file": "temps-repos-musculation.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "biset-triset",
+      "title": "Comment noter un biset ou un triset sans perdre une série ?",
+      "excerpt": "Trois séries de tirage, deux de curl. Organise le groupe, coche les mouvements au bon moment et retrouve ta place après une interruption.",
+      "date": "2027-01-01",
+      "category": "Musculation",
+      "image": "seance",
+      "file": "biset-triset.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "poids-du-corps-lest",
+      "title": "Quels kilos noter pour des tractions lestées ou assistées ?",
+      "excerpt": "Distingue ton poids, le lest et l’assistance avec quatre exemples de saisie. Vérifie aussi le volume d’une série réalisée par côté.",
+      "date": "2027-01-01",
+      "category": "Musculation",
+      "image": "historique",
+      "file": "poids-du-corps-lest.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "planifier-semaine-musculation",
+      "title": "Comment planifier ta semaine de musculation quand tes horaires changent",
+      "excerpt": "Un lundi fixe, des jeudis variables et un samedi sur deux. Programme sept rendez-vous en trois réglages et déplace les imprévus.",
+      "date": "2027-01-01",
+      "category": "Organisation",
+      "image": "planning",
+      "file": "planifier-semaine-musculation.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "calculer-allure-course",
+      "title": "Calculer ton allure de course et la convertir en km/h",
+      "excerpt": "De 7,5 km en 41 min 15 s à 5 min 30 s au kilomètre. Refais le calcul, retrouve la vitesse sur tapis et vérifie la moyenne de deux tronçons.",
+      "date": "2027-01-01",
+      "category": "Course",
+      "image": "historique",
+      "file": "calculer-allure-course.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "carnet-course-a-pied",
+      "title": "Un carnet de course que tu pourras relire dans un mois",
+      "excerpt": "Quatre sorties, une pause au portail et deux tours du parc à comparer. Voici les quelques détails à noter pour comprendre tes chronos un mois plus tard.",
+      "date": "2027-01-01",
+      "category": "Course",
+      "image": "accueil-cream",
+      "file": "carnet-course-a-pied.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "musculation-et-course",
+      "title": "Musculation et course à pied dans la même semaine",
+      "excerpt": "Deux séances en salle et deux sorties à pied tiennent-elles dans ton agenda ? Compte les trajets, programme les répétitions et déplace une séance isolée.",
+      "date": "2027-01-01",
+      "category": "Organisation",
+      "image": "planning",
+      "file": "musculation-et-course.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "journal-nutrition",
+      "title": "Comment saisir les bonnes portions dans ton journal nutritionnel ?",
+      "excerpt": "Un pot de 125 g, une étiquette pour 100 g et un dîner déjà compté. Vérifie les unités, relis ta dictée et repère les doublons dans le journal.",
+      "date": "2027-01-01",
+      "category": "Nutrition",
+      "image": "nutrition",
+      "file": "journal-nutrition.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "preparer-repas-semaine",
+      "title": "Préparer les repas de la semaine avec deux recettes et une liste de courses",
+      "excerpt": "Deux recettes et six repas suffisent pour apprendre à calculer tes courses, ajuster une quantité quand le planning change et noter ta part du plat.",
+      "date": "2027-01-01",
+      "category": "Nutrition",
+      "image": "nutrition",
+      "file": "preparer-repas-semaine.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "chapitre-13-pourquoi-j-ai-choisi-sessio-max",
+      "title": "Chapitre 13 — Pourquoi j’ai choisi Sessio MAX",
+      "excerpt": "J’ai hésité à garder l’offre à vie. En préparant la V2, il a aussi fallu décider à quel moment parler d’abonnement à quelqu’un qui vient juste de finir sa séance.",
+      "date": "2027-01-01",
+      "category": "Coulisses",
+      "image": "bilan",
+      "file": "chapitre-13-pourquoi-j-ai-choisi-sessio-max.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "chapitre-12-les-widgets-en-black-et-cream",
+      "title": "Chapitre 12 — Les widgets en Black et Cream",
+      "excerpt": "J’aimais bien mon tableau de bord. Puis j’ai activé les widgets Nutrition et Objectifs ensemble. D’un coup, je voyais tout en double.",
+      "date": "2027-01-01",
+      "category": "Coulisses",
+      "image": "accueil-cream",
+      "file": "chapitre-12-les-widgets-en-black-et-cream.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "chapitre-11-une-coche-pour-lancer-le-chrono",
+      "title": "Chapitre 11 — Une coche pour lancer le chrono",
+      "excerpt": "Je voulais alléger l’écran de séance tout en gardant les réglages qui servent quand la salle est pleine. Le biset est un bon moyen de voir si on s’en est bien sorti.",
+      "date": "2027-01-01",
+      "category": "Coulisses",
+      "image": "seance",
+      "file": "chapitre-11-une-coche-pour-lancer-le-chrono.md",
+      "updated": "2027-01-01"
+    },
+    {
+      "slug": "chapitre-10-le-bug-de-la-seance-qui-revenait",
+      "title": "Chapitre 10 — Le bug de la séance qui revenait",
+      "excerpt": "Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.",
+      "date": "2027-01-01",
+      "category": "Coulisses",
+      "image": "planning",
+      "file": "chapitre-10-le-bug-de-la-seance-qui-revenait.md",
+      "updated": "2027-01-01"
+    },
+    {
       "slug": "chapitre-09-pourquoi-je-documente-la-creation-de-sessio",
       "title": "Chapitre 09 — Pourquoi je documente la création de Sessio",
-      "excerpt": "Ce blog n’est pas là pour faire semblant que tout est simple. Il est là pour raconter le vrai parcours : les tests, les doutes, les choix, les erreurs et les progrès.",
+      "excerpt": "J’ai envie de pouvoir relire mes choix quand j’aurai changé d’avis. Ce journal sert aussi à montrer ce qu’un retour de la salle change dans l’appli.",
       "date": "2026-05-14",
-      "updated": "2026-05-14",
-      "readingTime": "4 min de lecture",
-      "tags": [
-        "Tymike94",
-        "Storytelling",
-        "No bullshit"
-      ],
-      "file": "chapitre-09-pourquoi-je-documente-la-creation-de-sessio.md"
+      "category": "Coulisses",
+      "image": "historique",
+      "file": "chapitre-09-pourquoi-je-documente-la-creation-de-sessio.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui",
-      "title": "Chapitre 08 — Android, web, iOS : où en est Sessio aujourd’hui ?",
-      "excerpt": "Au 14 mai 2026, Sessio n’est plus juste une idée. Le web existe, Android avance, iOS est en cours, et le produit commence à rencontrer le réel.",
+      "title": "Chapitre 08 — Où en sont Android, le web et iOS ?",
+      "excerpt": "Le 14 mai 2026, je fais le point sur ce qu’on peut déjà essayer et les étapes encore en cours pour les versions mobiles.",
       "date": "2026-05-14",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Aujourd’hui",
-        "Lancement",
-        "Roadmap"
-      ],
-      "file": "chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui.md"
+      "category": "Coulisses",
+      "image": "planning",
+      "file": "chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet",
       "title": "Chapitre 07 — Les galères techniques qui font grandir le projet",
-      "excerpt": "Firebase, domaines, paiements, builds, certificats, bugs mobiles… chaque galère est pénible sur le moment, mais elle transforme Sessio en produit plus solide.",
+      "excerpt": "Un écran de paiement qui s’ouvre, une connexion Google qui revient au bon endroit, un fichier iOS généré… Comment savoir qu’on a vraiment fini le boulot ?",
       "date": "2026-05-12",
-      "updated": "2026-05-14",
-      "readingTime": "6 min de lecture",
-      "tags": [
-        "Galères",
-        "Firebase",
-        "Debug"
-      ],
-      "file": "chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet.md"
+      "category": "Coulisses",
+      "image": "seance",
+      "file": "chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-06-gratuit-pro-et-essai-sans-carte",
-      "title": "Chapitre 06 — Gratuit, Pro, et essai sans carte",
-      "excerpt": "Monétiser une app indépendante sans trahir l’expérience, c’est un équilibre compliqué. Je voulais garder l’essentiel accessible, mais construire quelque chose de viable.",
+      "title": "Chapitre 06 — Gratuit, Pro et essai sans carte",
+      "excerpt": "Si tu prépares ton programme le dimanche et que tu reprends la salle plus tard, quand faut-il lancer tes quatorze jours d’essai ?",
       "date": "2026-05-11",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Business",
-        "Pro",
-        "Monétisation"
-      ],
-      "file": "chapitre-06-gratuit-pro-et-essai-sans-carte.md"
+      "category": "Coulisses",
+      "image": "historique",
+      "file": "chapitre-06-gratuit-pro-et-essai-sans-carte.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible",
       "title": "Chapitre 05 — Mettre Sessio en ligne et le rendre accessible",
-      "excerpt": "Avoir une app, c’est une chose. La rendre vraiment accessible sur web, Android, iPhone, avec un domaine propre et une installation simple, c’est une autre étape.",
+      "excerpt": "Quelqu’un te demande où essayer ton appli. Tu lui donnes une adresse. Tout ce qui se passe après ce clic fait déjà partie de Sessio.",
       "date": "2026-05-10",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Web",
-        "PWA",
-        "Lancement"
-      ],
-      "file": "chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible.md"
+      "category": "Coulisses",
+      "image": "accueil-cream",
+      "file": "chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-04-le-coeur-de-sessio-la-seance",
       "title": "Chapitre 04 — Le cœur de Sessio, c’est la séance",
-      "excerpt": "Tout peut graviter autour : programmes, historique, XP, stats, partage. Mais si le suivi de séance n’est pas fluide, Sessio rate sa mission.",
+      "excerpt": "Un retour sur le chrono de récupération m’a rappelé une habitude toute bête. Entre deux séries, on quitte souvent l’appli.",
       "date": "2026-05-09",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Séance",
-        "UX",
-        "Produit"
-      ],
-      "file": "chapitre-04-le-coeur-de-sessio-la-seance.md"
+      "category": "Coulisses",
+      "image": "seance",
+      "file": "chapitre-04-le-coeur-de-sessio-la-seance.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-03-apprendre-a-construire-en-construisant",
       "title": "Chapitre 03 — Apprendre à construire en construisant",
-      "excerpt": "Sessio s’est construit en avançant : Flutter, Firebase, écrans, erreurs, corrections, refontes. Pas une trajectoire parfaite, mais une progression réelle.",
+      "excerpt": "Ajouter une photo à un programme m’a obligé à regarder ce qui se passe entre le choix du fichier et le moment où je retrouve ma couverture sur un autre écran.",
       "date": "2026-05-08",
-      "updated": "2026-05-14",
-      "readingTime": "6 min de lecture",
-      "tags": [
-        "Développement",
-        "Flutter",
-        "Galères"
-      ],
-      "file": "chapitre-03-apprendre-a-construire-en-construisant.md"
+      "category": "Coulisses",
+      "image": "planning",
+      "file": "chapitre-03-apprendre-a-construire-en-construisant.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-02-faire-simple-au-lieu-de-faire-gros",
       "title": "Chapitre 02 — Faire simple au lieu de faire gros",
-      "excerpt": "Le piège quand tu crées une app, c’est de vouloir tout ajouter. Moi aussi je suis tombé dedans. Puis j’ai compris que Sessio devait d’abord faire quelques choses parfaitement.",
+      "excerpt": "Entre deux séries, je veux voir ce que je viens de faire et ce qu’il me reste. Pour décider où ranger le reste, je pars de ce moment-là.",
       "date": "2026-05-07",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Produit",
-        "Focus",
-        "Décisions"
-      ],
-      "file": "chapitre-02-faire-simple-au-lieu-de-faire-gros.md"
+      "category": "Coulisses",
+      "image": "accueil-black",
+      "file": "chapitre-02-faire-simple-au-lieu-de-faire-gros.md",
+      "updated": "2027-01-01"
     },
     {
       "slug": "chapitre-01-pourquoi-j-ai-commence-sessio",
       "title": "Chapitre 01 — Pourquoi j’ai commencé Sessio",
-      "excerpt": "Avant Sessio, il n’y avait pas une grande stratégie brillante. Il y avait surtout un problème très simple : je voulais suivre mes séances sans me battre avec un outil qui ne me ressemblait pas.",
+      "excerpt": "Dix reps sur la première série, d’accord. Et sur les deux suivantes ? C’est en cherchant un carnet que j’aurais envie de sortir à chaque séance que j’ai lancé Sessio.",
       "date": "2026-05-06",
-      "updated": "2026-05-14",
-      "readingTime": "5 min de lecture",
-      "tags": [
-        "Journal de bord",
-        "Origine",
-        "Sessio"
-      ],
-      "file": "chapitre-01-pourquoi-j-ai-commence-sessio.md"
+      "category": "Coulisses",
+      "image": "seance",
+      "file": "chapitre-01-pourquoi-j-ai-commence-sessio.md",
+      "updated": "2027-01-01"
     }
   ]
 }

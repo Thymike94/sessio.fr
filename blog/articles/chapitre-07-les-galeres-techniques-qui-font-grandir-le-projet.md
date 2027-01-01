@@ -1,99 +1,45 @@
 # Chapitre 07 — Les galères techniques qui font grandir le projet
 
-Il y a une image assez fausse de la création d’une app.
+Il y a un mot dont je commence à me méfier en travaillant sur Sessio. C’est « presque ».
 
-On imagine parfois une progression propre : idée, design, code, lancement.
+J’ai presque fini la connexion. Le paiement est presque bon. Pour l’iPhone, on y est presque.
 
-En réalité, c’est beaucoup plus chaotique.
+Selon ce qu’il y a derrière, ça peut vouloir dire qu’il reste à déplacer un bouton ou à comprendre comment trois services différents sont censés se parler.
 
-Tu avances, puis un truc casse. Tu corriges, puis un autre problème apparaît. Tu règles une configuration, puis tu découvres qu’elle ne marche pas dans un autre environnement.
+## Je pars d’un problème de connexion
 
-Sessio n’a pas échappé à ça.
+Imagine que tu ouvres Sessio dans ton navigateur, que tu choisisses ton compte Google et qu’une fois revenu sur l’appli, tu te retrouves encore devant l’écran de connexion.
 
-## Firebase : puissant, mais pas sans friction
+De ton côté, c’est vite vu. Tu voulais te connecter, tu es toujours dehors.
 
-Firebase m’a permis d’aller vite.
+Du mien, il y a déjà plusieurs endroits à regarder. Est-ce que tu es parti de sessio.fr ou de la version web sur app.sessio.fr ? Est-ce que Firebase reconnaît le domaine ? Est-ce que Google te renvoie à la bonne adresse ? Et une fois revenu, est-ce que l’appli a bien récupéré ta session ?
 
-Authentification, Firestore, Storage, Functions, Hosting : c’est énorme pour un projet indépendant.
+À force de travailler sur les domaines et les redirections, je comprends mieux l’intérêt de savoir exactement à quelle étape ça s’arrête.
 
-Mais chaque brique a ses règles.
+Avec Firebase, il faut aussi distinguer deux choses qui, sur le téléphone, peuvent donner le même écran vide. Est-ce que le compte a le droit de lire ses séances ? Et est-ce que la base de données sait les retrouver dans l’ordre demandé ? Selon le cas, je vais regarder les règles d’accès ou les index qui servent à classer les résultats.
 
-Il faut configurer les domaines autorisés, les règles Firestore, les index, les fonctions, les secrets, les APIs Google Cloud, les versions Node, les déploiements.
+## Le paiement qui a l’air de marcher
 
-Un message d’erreur peut parfois cacher trois sujets différents : une API pas activée, une permission manquante, une version obsolète, ou une configuration mal placée.
+Autre exemple. Le formulaire de paiement s’ouvre, tu valides et tu reviens sur Sessio. Tout a l’air impeccable.
 
-C’est frustrant, mais ça force à comprendre ce que tu utilises.
+Maintenant, ferme l’appli et reconnecte-toi. Est-ce que tu as toujours accès à Pro ?
 
-## Les domaines et la connexion
+Pour Stripe, il y a notamment un message que le service de paiement envoie directement au serveur. Ça s’appelle un webhook. Il permet de recevoir des informations sur la transaction indépendamment de la page que tu as sous les yeux.
 
-Un autre sujet a été la connexion entre les domaines.
+Avec les produits de test, les comptes de test et les différentes configurations de Google Play et de Stripe, j’ai intérêt à savoir dans quel environnement je suis en train de faire ma vérification. Pour le coup, je préfère avoir un doute pendant les essais qu’au moment où quelqu’un sort sa carte.
 
-Quand tu as sessio.fr, app.sessio.fr, l’hébergement Firebase, le web, les redirections, l’authentification Google, tu dois t’assurer que tout communique bien.
+## Et là, il y a Apple
 
-Un utilisateur ne doit pas avoir à comprendre l’infrastructure.
+J’ai pu générer le fichier de l’application iOS, l’IPA. J’étais content d’en être arrivé là.
 
-Il clique, il se connecte, ça marche.
+Il reste le compte développeur, les certificats, les informations dans App Store Connect et l’envoi à Apple avec les bons outils, dont Transporter. Tant que je n’ai pas été au bout de ce parcours, je garde le mot « presque ».
 
-Sauf que pour arriver à ce “ça marche”, il faut parfois régler des détails minuscules.
+## Le renseignement qui m’aide le plus
 
-Et ces détails minuscules sont exactement ceux qui peuvent donner une impression non professionnelle si tu les rates.
+Sur le souci du chrono de récupération, le détail décisif du retour, c’était ce que la personne faisait **pendant que le chrono tournait**. Elle passait sur autre chose sur son téléphone.
 
-## Les paiements et les environnements
+Si tu tombes sur un souci dans Sessio, indique-moi l’appareil, ce que tu faisais juste avant et ce que tu as retrouvé en revenant. Un exemple avec des données fictives me va très bien.
 
-Les paiements ont aussi leur lot de pièges.
+Ça peut paraître anodin de préciser qu’on a changé de musique. Pour reproduire un bug, ça peut faire toute la différence.
 
-Entre Google Play, Stripe, les modes test, les comptes de test, les produits, les webhooks, les redirections après checkout, il y a beaucoup de points de rupture.
-
-Un paiement peut fonctionner techniquement, mais ne pas mettre à jour le bon statut.
-
-Un checkout peut s’ouvrir, mais revenir au mauvais endroit.
-
-Un compte peut être considéré comme test alors que tu pensais être en production.
-
-Ce sont des galères très concrètes, parce qu’elles touchent directement la confiance.
-
-Quand quelqu’un paye, tout doit être clair.
-
-## iOS : une étape à part
-
-iOS a été encore une autre étape.
-
-Le build, les certificats, le compte développeur, App Store Connect, Transporter, l’IPA : tout ça te rappelle que publier une app Apple demande un vrai parcours.
-
-Au moment où j’écris ces lignes, l’IPA de Sessio a pu être générée, mais il faut encore que tout soit propre côté App Store Connect et compte développeur pour aller au bout de l’envoi.
-
-C’est typiquement le genre d’étape où tu as l’impression d’être presque arrivé, puis tu découvres qu’il manque encore une case administrative ou technique.
-
-## Les bugs utilisateurs
-
-Et puis il y a les bugs remontés par les utilisateurs.
-
-C’est parfois vexant, mais c’est surtout précieux.
-
-Un bug de chrono de récupération qui ne défile pas correctement quand l’utilisateur quitte l’app pendant la séance, par exemple, ce n’est pas un détail.
-
-C’est une vraie situation d’usage.
-
-Ça rappelle que l’app doit fonctionner dans la vie réelle, pas seulement dans un test idéal où tu restes sagement sur le même écran.
-
-## Ce que ces galères changent
-
-Chaque galère technique oblige à rendre le projet plus solide.
-
-Tu comprends mieux ton architecture.
-
-Tu ajoutes des diagnostics.
-
-Tu fais plus attention aux plateformes.
-
-Tu évites de casser ce qui marche.
-
-Tu apprends à faire des patchs plus propres.
-
-Tu documentes mieux.
-
-Sur le moment, ce n’est pas agréable. Mais avec du recul, ce sont ces problèmes qui transforment une idée en vraie app.
-
-Un produit solide, ce n’est pas un produit qui n’a jamais eu de bug.
-
-C’est un produit dont les bugs sont trouvés, compris, corrigés, et qui devient meilleur à chaque fois.
+**Tymike94**

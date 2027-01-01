@@ -293,3 +293,14 @@ h3 { font-size: 1.65rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
 }
+
+/* Guides et outils sur la page d’accueil */
+.reading { display:grid; grid-template-columns: 41% 1fr; gap:5%; padding:var(--space) 0; border-bottom:1px solid var(--line); }
+.reading-list a { padding:1.15em 36px 1.15em 0; position:relative; display:block; font-size:clamp(1.05rem,1.6vw,1.33rem); letter-spacing:-.03em; line-height:1.3; font-weight:700; text-decoration:none; border-top:1px solid var(--line); }
+.reading-list a::after { content:''; position:absolute; right:.3em; top:calc(50% - .3em); width:.5em; height:.5em; transform:rotate(45deg); border:solid var(--green); border-width:2px 2px 0 0; }
+.reading-list .explore, .reading-list a:hover { color:var(--green); }
+.reading-list small { display:block; font-size:.8rem; color:var(--green); letter-spacing:.01em; margin-bottom:6px; }
+@media (max-width: 700px) {
+  .reading { grid-template-columns:1fr; gap:32px; }
+  .reading br { display:none; }
+}

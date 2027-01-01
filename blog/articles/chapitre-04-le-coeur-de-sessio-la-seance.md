@@ -1,81 +1,39 @@
 # Chapitre 04 — Le cœur de Sessio, c’est la séance
 
-À un moment, il a fallu arrêter de penser à Sessio comme une liste de fonctionnalités.
+Le chrono tourne. Tu changes de musique. Tu réponds à un message. Tu reviens dans Sessio.
 
-Parce qu’une app peut avoir plein d’écrans et ne pas être agréable à utiliser.
+Combien de temps il te reste ?
 
-La vraie question, c’est : **quel est le moment où Sessio doit être irréprochable ?**
+J’ai eu un retour sur un souci assez pénible. Quand on faisait autre chose sur son téléphone pendant la récup, le temps ne défilait pas toujours correctement. Le problème pouvait se voir sur iPhone comme sur Android.
 
-Pour moi, la réponse est évidente : pendant la séance.
+Moi qui voulais justement éviter d’avoir à surveiller l’heure entre deux séries…
 
-## Le pratiquant n’a pas le temps de se battre avec l’interface
+## Le test qui a du sens à la salle
 
-Quand tu es à la salle, tu n’es pas dans le même état que quand tu ranges tranquillement ton téléphone sur ton canapé.
+Si je lance un chrono et que je reste à le regarder jusqu’à zéro, j’ai testé une situation assez particulière. Je connais peu de monde qui fixe son téléphone pendant toute sa pause en regardant les secondes passer.
 
-Tu es entre deux séries. Tu transpires. Tu récupères. Tu veux savoir quoi faire ensuite. Tu ne veux pas chercher une option cachée dans un menu.
+Pour voir ce qui cloche, on peut prendre un exemple tout simple. Je pars sur une minute trente de repos. Au bout de trente secondes passées hors de Sessio, je dois retrouver à peu près une minute au retour. Si je reviens après deux minutes, ma pause est finie.
 
-L’app doit aller vite.
+Ce qui compte, c’est l’heure à laquelle je dois reprendre. Que le téléphone ait continué à dessiner chaque seconde à l’écran, franchement, je m’en fiche.
 
-Elle doit être lisible.
+C’est le genre de retour qui change la façon dont je regarde tout le reste de la séance.
 
-Elle doit te permettre de valider une série sans réfléchir.
+## Tu en étais à combien, déjà ?
 
-Elle doit respecter ton rythme.
+Il y a un petit moment que j’aime bien quand je coche une série. Je vois le compteur avancer et ce qu’il reste à faire. J’assume complètement le côté un peu gamer de Sessio, avec l’XP, les niveaux et les records.
 
-C’est pour ça que l’écran de séance est devenu un sujet central. C’est là que tout se joue.
+Mais si je dois poser mon téléphone pour aller chercher une paire d’haltères, le premier truc que je veux retrouver en revenant, c’est la ligne où je me suis arrêté.
 
-## Le chrono de récupération
+Une charge déjà écrite peut très bien être celle que j’ai prévu de faire. Il me faut une différence visible entre ce qui m’attend et ce que je viens réellement de soulever.
 
-Le temps de repos est un bon exemple.
+## Le même exercice, deux séances différentes
 
-Sur le papier, c’est simple : tu finis une série, un chrono démarre.
+Prends un développé couché en début de séance dédiée aux mouvements de poussée. Maintenant, place-le vers la fin d’une séance où tu as travaillé tout le corps.
 
-Mais dans l’usage réel, ça doit être propre. Il faut que le chrono ait du sens, qu’il ne gêne pas, qu’il aide vraiment. Et surtout, il faut qu’il soit fiable.
+Si je fais moins de reps dans le deuxième cas, j’ai envie de retrouver les autres exercices autour avant d’en tirer une conclusion. L’ordre a changé. Mon temps de récupération aussi, peut-être. Je peux même avoir dû improviser parce que le banc était pris.
 
-Un utilisateur m’a remonté un bug important : quand on lançait un temps de récupération puis qu’on faisait autre chose sur le téléphone, le temps ne défilait pas correctement. Et le problème pouvait se voir aussi bien sur iPhone que sur Android.
+C’est tout l’intérêt que je vois à garder une séance entière dans l’historique. Une perf prend du sens quand je peux revoir dans quelles conditions je l’ai faite.
 
-Ce genre de bug est typique d’une vraie app utilisée dans des conditions réelles.
+Au fond, le chrono et l’historique ont un truc en commun. **Entre le moment où je quitte l’écran et celui où je le retrouve, il s’est passé des choses.** J’ai besoin que Sessio en tienne compte.
 
-Ce n’est pas juste un détail technique. C’est une partie de l’expérience de séance. Si le chrono n’est pas fiable, le pratiquant perd confiance.
-
-## Valider les séries doit être satisfaisant
-
-Il y a aussi un aspect presque “jeu vidéo” dans le suivi d’une séance.
-
-Quand tu coches une série, quand tu avances dans ton entraînement, quand tu vois le nombre de séries validées monter, il doit y avoir une sensation de progression.
-
-Pas forcément avec des animations partout.
-
-Mais avec une interface qui te donne le sentiment que tu avances.
-
-C’est pour ça que j’aime l’idée de Sessio comme une app de fitness avec une touche gamer : niveaux, XP, progression, historique, records. Pas pour transformer la muscu en gadget, mais pour rendre visible l’effort accumulé.
-
-## L’historique donne du sens à la séance
-
-Une séance isolée, c’est bien.
-
-Mais une séance reliée à ton historique, c’est beaucoup plus fort.
-
-Quand tu peux revoir ce que tu as fait, comparer, comprendre, repérer une progression ou une stagnation, ton entraînement devient moins flou.
-
-C’est aussi pour ça que je veux que Sessio ait une vraie lecture de progression.
-
-Pas un truc culpabilisant qui te dit “tu es nul” ou “tu dois faire mieux”. Plutôt un radar neutre, qui t’aide à comprendre ce qui se passe.
-
-Tu peux progresser sur un exercice dans un contexte, stagner dans un autre, être plus fort sur une séance “Push lourd” que sur une séance “Full Body”. L’app doit respecter ce contexte.
-
-## Le produit doit rester proche du terrain
-
-Ce que je veux éviter, c’est l’app qui devient trop théorique.
-
-La muscu, ce n’est pas seulement des courbes parfaites. C’est des jours où tu es en forme, des jours où tu es fatigué, des machines prises, des séances modifiées, des temps de repos parfois approximatifs, des charges qui montent puis qui redescendent.
-
-Sessio doit aider à structurer sans nier la réalité.
-
-C’est pour ça que le cœur du produit reste la séance.
-
-Parce que c’est là que l’app rencontre le vrai monde.
-
-Le dashboard peut être beau. Le site peut être propre. Le blog peut raconter l’histoire. Mais si l’écran de séance n’est pas bon, Sessio n’est pas bon.
-
-C’est brutal, mais c’est sain comme principe.
+**Tymike94**

@@ -1,117 +1,37 @@
-# Chapitre 08 — Android, web, iOS : où en est Sessio aujourd’hui ?
+# Chapitre 08 — Où en sont Android, le web et iOS ?
 
-Au 14 mai 2026, Sessio n’est plus seulement une idée dans un coin de mon ordinateur.
+On est le 14 mai 2026. Si tu me demandes aujourd’hui où en est Sessio, la réponse dépend beaucoup du téléphone que tu as dans la main.
 
-Il y a une vraie app. Un vrai site. Un vrai domaine. Des vrais écrans. Des vrais bugs. Des vrais choix de produit. Des premiers retours. Et une trajectoire qui commence à se dessiner.
+Je pose ça ici avec la date parce que, le jour où je relirai ce chapitre, j’aurai probablement oublié dans quel ordre tout ça s’est fait.
 
-Ce n’est pas encore le produit final que j’imagine.
+## Si tu veux essayer depuis ton navigateur
 
-Mais ce n’est plus juste un concept.
+Le site sessio.fr existe et l’application web aussi. Le premier sert à découvrir le projet. Sur app.sessio.fr, tu peux accéder à ton carnet.
 
-## Le web est devenu une porte d’entrée
+C’est la réponse la plus simple que j’ai aujourd’hui pour quelqu’un qui veut se faire une idée. Sur iPhone, il y a aussi la possibilité d’ajouter la version web à l’écran d’accueil. J’ai expliqué le principe dans [le chapitre sur la mise en ligne](/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/).
 
-Sessio existe via le web, avec l’idée que l’utilisateur puisse découvrir l’app, comprendre le projet, et accéder à une expérience utilisable.
+Un test qui m’intéresse particulièrement dans cette configuration, c’est de préparer une séance tranquillement sur ordinateur puis de chercher à la retrouver sur le téléphone. À la maison, un grand écran pour organiser un programme, c’est quand même agréable. À la salle, mon ordinateur va rester où il est.
 
-Le site sessio.fr sert de vitrine.
+## Sur Android, je travaille sur le passage par Google Play
 
-L’app web permet d’ouvrir Sessio plus directement.
+Il y a la version que je peux faire tourner sur un téléphone, celle que je distribue pour les tests et le parcours de quelqu’un qui découvre l’application dans la boutique.
 
-Et la logique PWA permet notamment d’expliquer aux utilisateurs iPhone comment ajouter l’app sur leur écran d’accueil, en attendant que le parcours App Store soit totalement en place.
+Je dois vérifier les produits intégrés, les comptes qui servent aux essais et ce que Google Play renvoie à Sessio. Je veux notamment être sûr qu’un pratiquant comprend ce qu’il peut utiliser gratuitement, ce qu’il essaie et ce qui correspond à un achat.
 
-Ce n’est pas un détail. Pour une app indépendante, réduire la friction d’accès est essentiel.
+C’est une partie du projet où je préfère prendre le temps de refaire le parcours du début à la fin.
 
-Si quelqu’un doit attendre, chercher, comprendre trop de choses, tu peux le perdre avant même qu’il teste.
+## Côté iPhone, j’ai le fichier de l’appli
 
-## Android avance avec ses propres contraintes
+L’IPA a pu être générée. Il reste à aller au bout des étapes liées au compte développeur et à App Store Connect pour qu’Apple puisse recevoir et traiter l’application.
 
-Android est une plateforme importante pour Sessio.
+La tentation, à ce moment-là, c’est de donner une date. Je vais déjà commencer par distinguer ce que j’ai sur mon ordinateur de ce que tu peux effectivement installer sur ton téléphone.
 
-Mais publier et monétiser sur Android, ce n’est pas seulement générer une app.
+## Ce que je regarde en attendant
 
-Il y a Google Play, les produits intégrés, les tests, la production, les comptes de test, les validations, les comportements parfois surprenants.
+Il y a déjà des premiers retours et des sujets assez concrets à reprendre sur Sessio. Est-ce qu’on comprend quoi lancer en arrivant sur l’accueil ? Est-ce que le chrono suit quand on quitte l’écran ? Est-ce qu’on retrouve une séance sans se demander comment elle s’appelait ?
 
-Une partie du travail consiste donc à faire en sorte que l’expérience utilisateur soit simple, même si derrière la technique est compliquée.
+J’ai aussi envie de creuser ce radar de progression. Si je fais moins de reps sur un exercice, j’aimerais pouvoir comprendre ce qui a changé autour. J’ai assez de recul sur mes entraînements pour savoir qu’une courbe toute seule peut vite me raconter des bêtises.
 
-L’utilisateur ne doit pas voir les histoires de configuration.
+**Voilà où j’en suis en mai.** Quelqu’un peut déjà ouvrir Sessio, essayer une séance et me dire ce qui l’a gêné. Pour un projet que j’ai commencé dans mon coin, ça me fait déjà quelque chose.
 
-Il doit juste ouvrir l’app, créer son compte, suivre sa séance, et comprendre ce qui est gratuit ou Pro.
-
-## iOS est en cours
-
-iOS est une étape importante, parce qu’une app de muscu a naturellement sa place sur iPhone.
-
-Mais le chemin Apple demande d’être carré.
-
-Compte développeur, identité, App Store Connect, certificat, build, IPA, Transporter : chaque étape doit être validée.
-
-À ce stade, l’IPA de Sessio a pu être générée, mais il reste les étapes nécessaires côté Apple pour que l’app puisse être envoyée et traitée correctement.
-
-C’est une phase un peu frustrante, parce que tu as l’impression que le produit est prêt, mais la distribution demande encore du travail.
-
-## Le produit continue de se préciser
-
-Au-delà des plateformes, Sessio continue d’évoluer sur le fond.
-
-Le dashboard doit être plus clair.
-
-L’écran de séance doit rester le cœur.
-
-L’historique doit devenir plus utile.
-
-Le radar de progression doit aider à comprendre sans juger.
-
-Le système Pro doit être clair et juste.
-
-Le blog doit raconter le chemin, pas seulement vendre l’app.
-
-Petit à petit, Sessio prend une forme plus nette : une app de musculation française, indépendante, construite avec une vraie obsession du suivi de séance.
-
-## Ce qui reste à faire
-
-Il reste beaucoup de choses.
-
-Stabiliser.
-
-Améliorer l’expérience.
-
-Corriger les bugs.
-
-Rendre l’onboarding plus évident.
-
-Clarifier les offres.
-
-Publier proprement sur les stores.
-
-Créer du contenu.
-
-Obtenir plus de retours.
-
-Faire connaître Sessio sans tomber dans les promesses exagérées.
-
-C’est beaucoup.
-
-Mais c’est aussi exactement le jeu quand tu construis un produit indépendant.
-
-## Le vrai état du projet
-
-Je dirais que Sessio est dans une phase charnière.
-
-Assez avancé pour être réel.
-
-Pas encore assez mature pour considérer que le travail est fini.
-
-C’est une position inconfortable, mais intéressante.
-
-Parce que maintenant, chaque amélioration peut avoir un impact concret.
-
-Chaque bug corrigé rend l’app plus fiable.
-
-Chaque article peut expliquer le projet.
-
-Chaque retour utilisateur peut orienter une décision.
-
-Chaque version rapproche Sessio de ce que je veux vraiment construire.
-
-Aujourd’hui, Sessio n’est pas parfait.
-
-Mais il existe. Il avance. Et c’est déjà une étape énorme.
+**Tymike94**

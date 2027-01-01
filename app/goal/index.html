@@ -1,58 +1,79 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="referrer" content="no-referrer" />
-  <meta name="robots" content="noindex" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Ton objectif · Sessio</title>
-  <meta name="description" content="Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message." />
-  <meta name="theme-color" content="#0a0a0a" />
-  <link rel="canonical" href="https://sessio.fr/app/goal/" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sessio.fr/app/goal/" />
-  <meta property="og:title" content="Ton objectif · Sessio" />
-  <meta property="og:description" content="Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message." />
-  <meta property="og:image" content="https://sessio.fr/web-app-manifest-512x512.png" />
-  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="/blog/assets/blog.css" />
+  <meta name="description" content="Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message.">
+  <link rel="canonical" href="https://sessio.fr/app/goal/">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#101211">
+  <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Le carnet de Sessio">
+  <link rel="icon" type="image/png" href="/assets/v2/logo.png">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+  <script defer src="/assets/v2/site.js"></script>
+  <meta name="referrer" content="no-referrer">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Sessio">
+  <meta property="og:title" content="Ton objectif · Sessio">
+  <meta property="og:description" content="Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message.">
+  <meta property="og:url" content="https://sessio.fr/app/goal/">
+  <meta property="og:image" content="https://sessio.fr/assets/v2/partage.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
 </head>
 <body data-app-fallback>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Retour à l'accueil Sessio"><span class="brand-mark">S</span><span>Sessio<span class="accent">.</span></span></a>
-      <nav class="top-nav" aria-label="Navigation principale">
-        <a href="/">Accueil</a>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="masthead">
+    <div class="shell bar">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" alt="">Sessio</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="/#pendant">La séance</a>
+        <a href="/#progression">L’application</a>
+        <a href="/#max">Sessio MAX</a>
         <a href="/blog/">Blog</a>
-        <a href="/contact/">Contact</a>
-        <a href="/confidentialite/">Confidentialité</a>
-        <a class="nav-cta" href="/app/">Ouvrir Sessio</a>
+        <a href="/outils/">Outils</a>
+        <a href="/#faq">FAQ</a>
       </nav>
-    </header>
-    <main>
-      <section class="legal-hero launch">
-        <p class="eyebrow">iPhone et Android</p>
-        <h1>Ton objectif</h1>
-        <p class="legal-subtitle">Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message. Choisis ta boutique pour installer ou ouvrir l’application.</p>
-        <div class="hero-actions store-actions">
-          <a class="btn-primary" href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" data-store="app_store" data-placement="app_goal" rel="noreferrer">App Store · iPhone et iPad</a>
-          <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" data-store="google_play" data-placement="app_goal" rel="noreferrer">Google Play · Android</a>
+      <a href="/app/" class="button download nav-cta">Ouvrir <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="Menu de navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main" class="launch">
+    <div class="shell">
+      <img class="app-icon" src="/assets/v2/logo.png" width="82" height="82" alt="">
+      <h1>Ton objectif</h1>
+      <p class="lead">Connecte-toi au compte Sessio qui contient cet objectif, puis rouvre le lien d’origine depuis ton message.</p>
+      <div id="boutiques">
+        <div class="store-actions">
+          <a class="store" data-store="app_store" data-placement="app" href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" rel="noopener noreferrer" aria-label="Télécharger Sessio sur l’App Store pour iPhone et iPad">
+            <svg width="26" height="28" viewBox="0 0 24 26" fill="currentColor" aria-hidden="true"><path d="M17.3.5c.2 1.5-.5 3.2-1.6 4.4-1.1 1.3-2.5 2-4 1.8-.2-1.6.6-3.1 1.7-4.3 1-1 2.5-1.8 3.9-1.9ZM21.9 8.8c-3.9 2.4-3.9 8.1.9 10.1-.7 2-3.1 6.4-5.7 6.4-1.6 0-2.8-1-4.6-1s-3 1-4.5 1C4.8 25.3 1 17.8 1 13.6c0-4.5 3.2-7.1 6.5-7.1 1.8 0 3.3 1.1 4.7 1.1 1.2 0 3.3-1.2 5-1.2 1.9 0 3.7.7 4.7 2.4Z"/></svg>
+            <span><small>Pour iPhone et iPad</small><strong>App Store</strong></span>
+          </a>
+          <a class="store" data-store="google_play" data-placement="app" href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" rel="noopener noreferrer" aria-label="Télécharger Sessio sur Google Play pour Android">
+            <svg width="26" height="28" viewBox="0 0 26 28" aria-hidden="true"><path fill="#53c7ff" d="M2 1 15 14 2 27a2 2 0 0 1-1-2V3q0-1.4 1-2Z"/><path fill="#40d482" d="m2 1 13 13 4-4L4 .9Q3 .3 2 1Z"/><path fill="#ff4f63" d="M2 27 15 14l4 4L4 27.1q-1 .6-2-.1Z"/><path fill="#ffcd3c" d="m15 14 4-4 5 2.8q1.6 1.2 0 2.4L19 18Z"/></svg>
+            <span><small>Pour Android</small><strong>Google Play</strong></span>
+          </a>
         </div>
-        <p class="note-box">Tu préfères utiliser un navigateur ? <a href="https://app.sessio.fr/" rel="noreferrer">Accéder à la version web</a>.</p>
-      </section>
-    </main>
-    <footer class="footer">
-      <p>© <span id="year">2026</span> Sessio. Créé par un pratiquant, pour les pratiquants.</p>
-      <div>
+      </div>
+      <p class="web"><a href="https://app.sessio.fr/" rel="noreferrer">Accéder à la version web <svg class="arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a></p>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="shell foot">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" loading="lazy" alt="">Sessio</a>
+      <div class="footlinks">
         <a href="/">Accueil</a>
         <a href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
         <a href="/contact/">Contact</a>
         <a href="/confidentialite/">Confidentialité</a>
         <a href="/suppression-compte/">Supprimer mon compte</a>
       </div>
-    </footer>
-  </div>
-  <script src="/scripts/site.js" defer></script>
+      <small>© 2027 Sessio</small>
+    </div>
+  </footer>
 </body>
 </html>

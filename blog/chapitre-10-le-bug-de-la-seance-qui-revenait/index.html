@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Le bug de la séance qui revenait · Sessio</title>
+  <meta name="description" content="Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/">
+  <meta name="theme-color" content="#101211">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" href="/assets/v2/logo.png">
+  <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Le carnet de Sessio">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+  <link rel="stylesheet" href="/assets/v2/carnet.css">
+  <script defer src="/assets/v2/site.js"></script>
+  <script defer src="/assets/v2/carnet.js"></script>
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Sessio">
+  <meta property="og:title" content="Le bug de la séance qui revenait · Sessio">
+  <meta property="og:description" content="Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.">
+  <meta property="og:url" content="https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/">
+  <meta property="og:image" content="https://sessio.fr/assets/v2/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="article:published_time" content="2027-01-01">
+  <meta property="article:modified_time" content="2027-01-01">
+  <meta property="article:section" content="Coulisses">
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Chapitre 10 — Le bug de la séance qui revenait",
+      "description": "Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.",
+      "inLanguage": "fr-FR",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "articleSection": "Coulisses",
+      "mainEntityOfPage": "https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/",
+      "url": "https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/",
+      "image": [
+        "https://sessio.fr/assets/v2/planning.webp",
+        "https://sessio.fr/assets/v2/partage.png"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "Tymike94",
+        "url": "https://sessio.fr/blog/auteur/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sessio",
+        "url": "https://sessio.fr/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://sessio.fr/assets/v2/logo.png"
+        }
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sessio",
+          "item": "https://sessio.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://sessio.fr/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chapitre 10 — Le bug de la séance qui revenait",
+          "item": "https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="masthead">
+    <div class="shell bar">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" alt="">Sessio</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="/#pendant">La séance</a>
+        <a href="/#progression">L’application</a>
+        <a href="/#max">Sessio MAX</a>
+        <a href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
+        <a href="/#faq">FAQ</a>
+      </nav>
+      <a href="/app/" class="button download">Télécharger <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="Menu de navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+
+    <article>
+      <div class="paper-top"><div class="shell spread">
+        <div><p class="kicker"><a href="/blog/">Le carnet</a> / Coulisses · Chapitre 10</p>
+          <h1>Le bug de la séance qui revenait</h1>
+          <p class="lead">Je terminais une séance programmée et Sessio pouvait encore me proposer de la reprendre. Pour comprendre pourquoi, il faut regarder ce que le planning garde en mémoire.</p>
+          <p class="by"><a href="/blog/auteur/">Tymike94</a> · <time datetime="2027-01-01">1 janvier 2027</time> · 3 min de lecture</p>
+        </div>
+        <div class="slice"><img src="/assets/v2/planning.webp" width="780" height="1532" alt="La semaine dans le planning"></div>
+      </div></div>
+      <div class="shell reading-grid">
+        <aside class="contents"><nav aria-label="Sommaire"><p class="kicker">Dans cet article</p>
+          <ol><li><a href="#les-deux-lundis">Les deux lundis</a></li><li><a href="#ce-quon-garde-avec-le-brouillon">Ce qu’on garde avec le brouillon</a></li><li><a href="#mon-test-sur-le-téléphone">Mon test sur le téléphone</a></li></ol><a class="quiet" href="/blog/">Retour au blog</a></nav></aside>
+        <div class="article prose">
+          
+          <p>Dans <a href="/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/">le dernier chapitre de mai</a>, je me demandais si les gens auraient envie de rouvrir Sessio à la séance suivante.</p>
+<p>J’aurais dû préciser que je voulais aussi que Sessio les laisse passer à la suivante.</p>
+<p>Parce qu’une séance que tu viens de finir et que tu retrouves sur ton accueil avec un bouton « Reprendre », c’est quand même un sacré doute au moment de ranger tes affaires. Est-ce que j’ai oublié de valider ? Est-ce que mon entraînement est dans l’historique ? Si j’appuie, je vais l’enregistrer deux fois ?</p>
+<h2 id="les-deux-lundis">Les deux lundis</h2>
+<p>Imagine que tu programmes ta séance haut du corps tous les lundis. Tu as choisi les mêmes exercices pour plusieurs semaines et, assez logiquement, tu as laissé le même nom.</p>
+<p>Ce lundi, tu démarres depuis le planning. Tu coches quelques séries. Tu choisis « Sauvegarder &amp; Quitter », tu fermes l’appli et tu reprends un peu plus tard depuis l’accueil.</p>
+<p>À la reprise, tu reconnais ta séance. Tu vois le développé couché, tes charges, les reps déjà faites. Rien qu’en regardant l’écran, impossible de savoir si l’appli se souvient encore <strong>de quel lundi il s’agit</strong>.</p>
+<p>Et au moment de finir, cette information compte autant que le nombre de séries que tu as cochées.</p>
+<h2 id="ce-quon-garde-avec-le-brouillon">Ce qu’on garde avec le brouillon</h2>
+<p>Dans Sessio, il y a le modèle que tu réutilises, le créneau que tu as mis dans ta semaine et le compte rendu de ce que tu as vraiment fait. Les trois peuvent s’appeler « Haut du corps ».</p>
+<p>La correction consiste notamment à garder avec la séance en cours la référence exacte du créneau de départ. Même quand tu reviens par un autre écran, l’appli peut retrouver le bon lundi.</p>
+<p>Autre cas assez vicieux, l’historique peut déjà avoir enregistré la séance alors qu’il reste à mettre le planning à jour. Si la fin doit être relancée, Sessio doit pouvoir repartir de l’enregistrement existant. Une fois la séance bien rattachée au planning, on peut retirer le brouillon et le bouton qui allait avec.</p>
+<h2 id="mon-test-sur-le-téléphone">Mon test sur le téléphone</h2>
+<p>J’ai refait le parcours avec une séance programmée, une sortie en cours de route, la fermeture de l’appli, puis la reprise et la fin. Pour savoir si c’était bon, j’avais plusieurs endroits à regarder.</p>
+<ul>
+<li>Dans l’historique, je retrouve une seule séance avec ce que j’ai fait.</li>
+<li>Sur le planning, la bonne séance est cochée. Celle de la semaine prochaine reste à faire.</li>
+<li>Sur l’accueil, « Reprendre » a disparu.</li>
+</ul>
+<p>Et tant qu’à tester, il faut aussi essayer de finir sans avoir validé la moindre série. Un appui trop rapide sur « Finir » ne devrait pas me faire perdre ce que j’étais en train de préparer.</p>
+<p>Ce que j’aime bien dans cette correction, c’est que le dernier truc que je suis allé vérifier sur le téléphone, c’est un bouton qui devait avoir disparu.</p>
+
+          <aside class="after"><p>À toi de prendre le carnet.</p><a class="button" href="/app/">Ouvrir Sessio <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a></aside>
+          <nav aria-label="Autres articles" class="reading-list"><a href="/blog/chapitre-11-une-coche-pour-lancer-le-chrono/"><small>Chapitre suivant</small>Une coche pour lancer le chrono</a><a href="/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/"><small>Chapitre précédent</small>Pourquoi je documente la création de Sessio</a><a href="/blog/#journal"><small>Le carnet</small>Tous les chapitres</a></nav>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer class="footer">
+    <div class="shell foot">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" loading="lazy" alt="">Sessio</a>
+      <div class="footlinks">
+        <a href="/app/">Ouvrir Sessio</a>
+        <a href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
+        <a href="/contact/">Contact</a>
+        <a href="/confidentialite/">Confidentialité</a>
+        <a href="/suppression-compte/">Supprimer mon compte</a>
+      </div>
+      <div class="foot-stores">
+        <a href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" rel="noopener noreferrer" data-store="app_store" data-placement="footer">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" rel="noopener noreferrer" data-store="google_play" data-placement="footer">Google Play</a>
+      </div>
+      <small>© 2027 Sessio</small>
+    </div>
+  </footer>
+</body>
+</html>
