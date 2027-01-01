@@ -1,113 +1,37 @@
 # Chapitre 09 — Pourquoi je documente la création de Sessio
 
-Je pourrais faire un blog classique.
+Je pourrais commencer ce blog par des conseils pour progresser au développé couché. Et franchement, lire ou écrire sur la muscu, ça me plaît.
 
-Des articles du style “5 conseils pour progresser en musculation” ou “comment bien suivre ses séances”.
+Mais si je te raconte ce que j’ai fait aujourd’hui sur Sessio, il y a des chances qu’on parle d’un fichier iPhone, d’un bouton de connexion et du temps de repos entre deux séries. Sacré mélange, quand même.
 
-Il y aura peut-être ce type de contenu un jour, parce que ça peut être utile.
+Moi, c’est ce mélange-là que j’ai envie de garder ici.
 
-Mais ce n’est pas ce que j’ai envie de mettre au centre pour commencer.
+## J’ai déjà de quoi me contredire
 
-Ce que j’ai envie de raconter, c’est la création de Sessio de l’intérieur.
+Au [deuxième chapitre](/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/), j’explique à quel point je tiens à faire simple. Un peu plus loin, je parle de progression, de niveaux, d’historique, de programmes et d’une offre Pro.
 
-## Montrer la personne derrière l’app
+Je vois très bien comment ça peut finir. Une idée me plaît, je lui trouve une place. Une autre arrive, je lui en trouve une aussi. Et dans quelques mois j’ouvre l’appli à la salle en me demandant qui a bien pu vouloir mettre tout ça sur le même écran.
 
-Sessio n’est pas une app sortie d’une grosse machine anonyme.
+Au moins, on saura qui engueuler.
 
-C’est un projet indépendant, porté par moi, Tymike94, avec mes idées, mes doutes, mes choix, mes limites et mes progrès.
+## Ce que je veux retrouver en me relisant
 
-Et je pense que c’est une force.
+Quand je prends une décision, je sais très bien pourquoi je la prends. Quelques semaines après, je me rappelle surtout du résultat.
 
-Aujourd’hui, beaucoup de produits essayent de paraître plus gros qu’ils ne sont. Moi, je préfère assumer l’inverse : Sessio est en construction, mais il est construit avec intention.
+L’essai gratuit, par exemple. On peut très bien résumer le choix en quelques mots. Quatorze jours, sans carte, activation manuelle.
 
-Je veux que les gens puissent suivre le chemin.
+Le détail que je veux garder, c’est le cas du pratiquant qui entre son programme un dimanche et reprend la salle une semaine après. C’est en repensant à lui que je peux décider si une nouvelle façon de présenter l’essai lui laisse vraiment le choix du début.
 
-Pas seulement voir une landing page parfaite.
+Pareil pour le chrono. Si je note uniquement qu’il y a eu un bug, ça ne m’apprend pas grand-chose. Si je note qu’il faut sortir de l’appli pendant la pause pour comprendre le problème, je viens de garder un test utile pour une prochaine version.
 
-## Le format qui me ressemble
+## Et si tu lis ça en utilisant Sessio
 
-Ce qui me parle, c’est le format : j’expérimente, je teste, je raconte.
+Je suis Tymike94. Je fais de la muscu, je monte ce projet indépendant et je découvre un paquet de choses en cours de route.
 
-Pas de bullshit.
+Ça me ferait plaisir que tu puisses suivre une idée depuis le moment où elle arrive jusqu’à celui où tu peux essayer ce que j’en ai fait. Et si je change d’avis en chemin, tu auras de quoi comparer.
 
-Pas besoin de faire croire que chaque décision est brillante.
+Il reste de vraies questions pour moi. Est-ce que les pratiquants auront envie de rouvrir Sessio à la séance suivante ? Est-ce que le modèle gratuit et Pro tiendra dans le temps ? Qu’est-ce que j’aurai compliqué en voulant améliorer un écran ?
 
-Il y a des choix qui seront bons.
+**Je garde les questions ici, avec la date.** Pour les réponses, je préfère attendre d’avoir quelque chose à raconter.
 
-Il y a des choix que je corrigerai.
-
-Il y a des bugs que je n’avais pas vus.
-
-Il y a des idées qui auront l’air fortes sur le moment et qui seront peut-être trop compliquées ensuite.
-
-C’est normal.
-
-Le but, ce n’est pas d’avoir toujours raison. Le but, c’est d’avancer assez honnêtement pour construire mieux.
-
-## Créer une trace
-
-Ce blog sert aussi à garder une trace.
-
-Quand tu construis un projet, tu oublies vite tout ce que tu as traversé.
-
-Les problèmes de build.
-
-Les refontes d’écran.
-
-Les choix de pricing.
-
-Les galères de paiement.
-
-Les questions de positionnement.
-
-Les retours utilisateurs.
-
-Les doutes sur la bonne priorité.
-
-Sur le moment, tout paraît urgent. Quelques semaines plus tard, tu ne te souviens plus exactement pourquoi tu as pris telle décision.
-
-Écrire oblige à clarifier.
-
-Et clarifier aide à mieux décider.
-
-## Donner envie de suivre Sessio autrement
-
-Je ne veux pas seulement que quelqu’un découvre Sessio comme une app.
-
-J’aimerais qu’il puisse aussi suivre le projet.
-
-Voir les coulisses.
-
-Comprendre pourquoi telle fonction arrive.
-
-Comprendre pourquoi une autre attendra.
-
-Voir comment une app indépendante progresse, étape par étape.
-
-C’est plus humain.
-
-Et je pense que c’est plus fort qu’un discours marketing classique.
-
-## Le long terme
-
-Mon objectif avec Sessio, ce n’est pas juste de sortir une version et de disparaître.
-
-Je veux tester sérieusement le projet dans la durée.
-
-Voir s’il peut trouver son public.
-
-Voir si les pratiquants accrochent.
-
-Voir si le modèle économique tient.
-
-Voir si je peux améliorer l’app suffisamment pour qu’elle devienne un vrai compagnon de séance.
-
-Ce blog va accompagner ça.
-
-Il y aura les étapes propres, les étapes floues, les avancées, les corrections, les moments où je change d’avis.
-
-Et c’est exactement ce que je veux partager.
-
-Parce que Sessio n’est pas seulement un produit fini à vendre.
-
-C’est un projet en train de se construire.
+**Tymike94**

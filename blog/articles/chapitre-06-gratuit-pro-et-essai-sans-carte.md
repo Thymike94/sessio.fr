@@ -1,85 +1,42 @@
-# Chapitre 06 — Gratuit, Pro, et essai sans carte
+# Chapitre 06 — Gratuit, Pro et essai sans carte
 
-À un moment, il faut parler du sujet que beaucoup évitent : l’argent.
+Je voudrais que Sessio arrive à financer son développement. Voilà, on a parlé d’argent.
 
-Sessio est une app indépendante. Si je veux qu’elle continue d’exister, qu’elle s’améliore, qu’elle soit maintenue, qu’elle puisse avoir une vraie qualité, il faut un modèle économique.
+Maintenant, le truc qui m’intéresse, c’est de savoir si je trouverais le système correct en étant de l’autre côté du téléphone. Et là, j’ai un cas tout bête en tête.
 
-Mais je ne voulais pas tomber dans le piège classique : bloquer trop vite, frustrer l’utilisateur, mettre des pubs partout, ou donner l’impression que l’app est seulement là pour pousser un abonnement.
+## Le dimanche où tu prépares ton programme
 
-## Garder l’essentiel gratuit
+Tu découvres Sessio un dimanche. Tu as un peu de temps devant toi, tu rentres tes exercices, tu organises tes séances et tu regardes comment ça fonctionne.
 
-Depuis le départ, j’aime l’idée que Sessio reste accessible.
+Sauf que tu ne reprends l’entraînement que la semaine suivante.
 
-L’essentiel doit être utilisable gratuitement.
+Si tes quatorze jours d’essai partent à la création du compte, tu viens de consommer une bonne partie de ton essai sans avoir touché une barre. Pour juger de l’intérêt d’une analyse de progression, on a connu mieux.
 
-Parce que si quelqu’un veut juste créer ses séances, suivre ses entraînements et découvrir l’app, il doit pouvoir le faire sans avoir l’impression d’être pris à la gorge après deux clics.
+C’est pour ça que je tenais à deux choses sur l’essai de Sessio Pro.
 
-Je préfère qu’un utilisateur comprenne la valeur de Sessio en l’utilisant, pas en lisant une promesse marketing.
+- Tu choisis toi-même quand démarrent les 14 jours.
+- Tu peux les essayer sans renseigner de carte bancaire.
 
-C’est aussi une question de cohérence : Sessio est pensée pour les pratiquants. Pas seulement pour ceux qui payent dès la première minute.
+Quand je teste un truc, je n’ai aucune envie de me mettre une alarme pour penser à le résilier. Si tu veux continuer à la fin de l’essai, c’est à toi de prendre cette décision.
 
-## Pourquoi créer une version Pro
+## Où je mettrais la limite aujourd’hui
 
-À côté de ça, il faut quand même une version Pro.
+Je me projette sur deux passages à la salle.
 
-Pas comme un mur artificiel, mais comme un vrai niveau supérieur pour ceux qui veulent aller plus loin.
+Au premier, tu veux créer ta séance, choisir tes exercices et noter ce que tu fais. Au deuxième, tu veux rouvrir cette séance et retrouver tes repères. Si, entre les deux, je te demande de payer pour continuer à tenir ton carnet, j’ai du mal à défendre l’intérêt de la version gratuite.
 
-L’idée, c’est de réserver certaines fonctions avancées à Pro : plus de confort, plus d’analyse, plus de personnalisation, plus de profondeur.
+En revanche, une fois que tu as accumulé de l’historique, tu peux avoir envie de comparer plusieurs périodes, d’aller plus loin dans l’analyse d’un exercice ou d’automatiser une partie de ta préparation. Là, je vois une vraie raison de proposer Pro.
 
-Par exemple, tout ce qui touche à l’automatisation avancée, aux insights plus poussés, à certaines options de suivi ou d’expérience premium peut justifier une version payante.
+**Le carnet gratuit doit pouvoir servir à quelqu’un qui ne s’abonnera jamais.** J’ai envie que le projet reste accessible et sans pub.
 
-Le défi, c’est de faire une différence claire sans dégrader l’expérience gratuite.
+## Ce qui se passe après avoir appuyé sur le bouton d’achat
 
-## L’essai gratuit sans carte
+Côté Android, il faut composer avec Google Play Billing. Sur le web, j’ai travaillé avec Stripe. Côté iPhone, il faudra aussi tenir compte du fonctionnement d’Apple.
 
-Un choix important a été l’idée d’un essai gratuit de 14 jours, activable manuellement, sans carte bancaire.
+Un essai, un abonnement et un achat à vie ne donnent pas les mêmes droits au fil du temps. Si tu fermes l’appli juste après avoir payé, il faut encore que je sache retrouver le bon compte, vérifier la transaction et te rendre l’accès correspondant.
 
-Je trouve ça plus sain.
+C’est assez drôle d’ailleurs. Je passe du temps à décider si une option doit être gratuite ou payante, et derrière je peux en passer autant à vérifier ce qui se passe quand tu changes de téléphone.
 
-L’utilisateur n’a pas besoin de se demander s’il va oublier d’annuler. Il peut tester. Point.
+La limite entre les deux offres va sûrement bouger. Le jour où je la déplace, j’aimerais pouvoir t’expliquer ce que tu gagnes en payant et ce que tu gardes en restant gratuit.
 
-Le message que je voulais mettre en avant est simple :
-
-> Active ton essai gratuit 14 jours — Aucune carte bancaire requise.
-
-C’est plus honnête. Et ça colle mieux à l’image que je veux pour Sessio.
-
-Je préfère construire une relation de confiance plutôt que gratter des conversions par friction ou par oubli.
-
-## Les paiements : encore une couche de complexité
-
-Sur Android, il y a Google Play Billing.
-
-Sur le web, il y a Stripe.
-
-Sur iOS, il y aura les règles Apple.
-
-Chaque plateforme a ses contraintes. Et chaque contrainte peut créer un bug, une incohérence, un cas bizarre.
-
-Il faut gérer les statuts Pro, les essais, les abonnements, les achats à vie, les retours après paiement, les webhooks, les erreurs, les comptes de test, les environnements de production.
-
-De l’extérieur, tu vois juste un bouton “Passer Pro”.
-
-Derrière, c’est un vrai système.
-
-## Le modèle que je cherche
-
-Je ne veux pas que Sessio devienne une app agressive.
-
-Je veux une app gratuite utile, avec une version Pro suffisamment intéressante pour financer le projet.
-
-C’est un équilibre.
-
-Si tout est gratuit, le projet peut devenir difficile à maintenir.
-
-Si trop de choses sont bloquées, l’app perd son esprit.
-
-Donc la question que je me pose souvent est :
-
-> Est-ce que cette limite est juste ? Est-ce que cette fonction appartient vraiment au Pro ? Est-ce que l’utilisateur gratuit garde une vraie expérience ?
-
-Ce n’est pas une réponse figée.
-
-C’est quelque chose que j’ajuste avec le temps, les retours, et la réalité du produit.
-
-Mais le principe reste le même : construire une app viable sans trahir la confiance de ceux qui l’utilisent.
+**Tymike94**

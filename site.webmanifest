@@ -1,7 +1,7 @@
 {
   "name": "Sessio",
   "short_name": "Sessio",
-  "description": "Le partenaire de tes séances de muscu. Pour les pratiquants sérieux.",
+  "description": "Ton carnet de musculation pour suivre tes séries et ta progression.",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",

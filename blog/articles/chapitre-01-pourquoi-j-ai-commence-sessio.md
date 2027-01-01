@@ -1,74 +1,37 @@
 # Chapitre 01 — Pourquoi j’ai commencé Sessio
 
-Je ne vais pas romancer le truc comme si j’avais eu une vision parfaitement claire dès le départ.
+Tu vois le genre de séance où tu te souviens très précisément de la sensation sur la dernière rep au développé couché, mais où tu es incapable de dire combien tu en avais fait ?
 
-Sessio n’est pas né d’un business plan de trente pages. C’est né d’un agacement très simple : j’aime la musculation, j’aime suivre ce que je fais, mais je ne trouvais pas vraiment l’outil que j’avais envie d’utiliser à chaque séance.
+Je sais que c’était dur. Merci, ça m’aide vachement pour préparer ma barre aujourd’hui.
 
-Soit les apps étaient trop froides. Soit trop chargées. Soit pensées comme des logiciels de comptable. Soit orientées “bien-être global” alors que moi, mon sujet était beaucoup plus précis : **quand je suis à la salle, je veux savoir quoi faire, valider mes séries, gérer mes temps de repos, et garder une trace propre de ma progression.**
+J’aime la muscu. J’aime aussi suivre ce que je fais, voir si ça avance et comprendre pourquoi une séance m’a paru plus facile que la précédente. C’est en cherchant un outil que j’aurais envie de sortir à chaque entraînement que j’ai fini par commencer Sessio.
 
-Pas plus compliqué que ça.
+## Ce que j’aurais aimé retrouver au pied du banc
 
-## Le vrai point de départ
+Imagine trois séries à la même charge. Tu fais dix reps, puis neuf, puis huit. La fois suivante, tu fais dix, dix et huit.
 
-À la salle, il y a un moment que beaucoup de pratiquants connaissent.
+Si tu as juste retenu que tu es monté à dix, tu peux repartir en pensant que tu as refait exactement la même chose. Si tu as noté les trois séries, tu vois où tu as gratté une rep. Moi, ça me fait plaisir de la voir, cette rep.
 
-Tu arrives sur un exercice, tu regardes la machine, et tu te demandes :
+Et si tu as pris beaucoup plus de repos la deuxième fois, ça m’intéresse aussi de le savoir. À moi de juger ce que j’en fais pour la suite.
 
-- j’avais mis combien la dernière fois ?
-- j’avais fait combien de reps ?
-- j’étais monté ou j’avais stagné ?
-- j’avais vraiment progressé, ou j’avais juste eu une bonne sensation ?
+**C’est ce genre de détail que je voulais retrouver au moment de m’installer sur le banc.**
 
-Et souvent, tu fais “à peu près”.
+## Le problème avec une super appli qu’on laisse dans sa poche
 
-Sauf que “à peu près”, sur plusieurs mois, ça devient flou. Tu peux t’entraîner sérieusement, être régulier, forcer, et malgré tout perdre une partie de l’information qui te permettrait d’avancer mieux.
+J’ai eu du mal à trouver mon compte dans les applis de sport. Sur certaines, j’avais l’impression de remplir un tableau de compta. Sur d’autres, j’avais déjà traversé la moitié des sujets liés au bien-être avant de retrouver ma séance.
 
-C’est là que l’idée de Sessio a commencé à prendre de la place.
+Je me connais. Si noter une série devient pénible, je vais me dire que je remplirai tout en rentrant. Et une fois chez moi, bon courage pour départager huit et neuf sur l’avant-dernière série d’un exercice fait une heure plus tôt.
 
-## Une app par un pratiquant, pour les pratiquants
+Alors j’ai commencé à réfléchir dans l’ordre où je fais les choses à la salle. Je choisis ma séance. Je regarde ce que j’avais fait. Je m’entraîne, je note, je récupère. La prochaine fois, je veux retrouver tout ça sans avoir à me rappeler comment j’avais rangé mes notes.
 
-Je voulais une app française, simple, directe, avec une vraie ambiance muscu. Pas une app qui parle à tout le monde en surface, mais une app qui assume son public : les gens qui font leurs séances, qui aiment les programmes, les séries, les reps, les temps de repos, les records, l’historique.
+## Pourquoi ce nom
 
-Le délire, ce n’était pas de créer “la meilleure app du marché” en mode phrase marketing gonflée.
+J’avais en tête les mots séance et session. Sessio, c’était court, ça sonnait bien et je m’imaginais assez facilement avec cette icône sur mon téléphone.
 
-Le délire, c’était plutôt :
+Au départ, j’avais surtout un nom, un domaine et l’envie de me lancer dans un truc que je trouvais utile. Je voulais une appli française, avec les mots qu’on utilise à la salle et une ambiance qui donne envie d’y revenir.
 
-> Est-ce que je peux créer une app que moi, j’aurais vraiment envie d’ouvrir pendant ma séance ?
+Il y a aussi un défi assez personnel là-dedans. Est-ce que je suis capable de m’accrocher à un projet assez longtemps pour que quelqu’un d’autre ait envie de s’en servir ?
 
-Et cette question a guidé beaucoup de choix ensuite.
+J’ouvre ce journal pour garder une trace de la réponse, y compris les jours où je n’en aurai franchement aucune idée.
 
-## Le nom Sessio
-
-Le nom vient de l’idée de session, de séance, de moment d’entraînement.
-
-Je voulais un nom court, propre, utilisable comme marque, avec un côté app moderne, mais sans partir dans un truc trop compliqué. Sessio, ça sonne simple. Tu l’ouvres pour ta session. Tu suis ta séance. Tu gardes ta trace.
-
-Au début, ce n’était pas une société, pas une grosse structure, pas une équipe. C’était surtout un nom, une idée, un domaine, et une envie de construire quelque chose de concret.
-
-## Pourquoi je ne voulais pas faire une app “santé globale”
-
-C’est tentant, quand tu crées une app, de vouloir tout mettre.
-
-Nutrition, sommeil, poids, cardio, habitudes, objectifs, coach, réseau social, IA, programmes, statistiques, challenges, badges, tout.
-
-Mais plus j’avançais, plus je revenais à une idée simple : **le moment le plus important, c’est la séance.**
-
-Si l’expérience pendant l’entraînement est mauvaise, tout le reste ne sert à rien.
-
-Sessio devait donc commencer par le cœur : créer une séance, la suivre, valider les séries, gérer les temps de repos, retrouver l’historique.
-
-Le reste peut venir après. Mais le cœur doit être solide.
-
-## Ce que Sessio représente pour moi
-
-Sessio, ce n’est pas juste une app de muscu. C’est aussi un test personnel.
-
-Un test de constance. Un test de capacité à construire un produit. Un test pour voir si je peux transformer une idée en quelque chose que des gens utilisent vraiment.
-
-Je n’ai pas envie de vendre une image parfaite. Je préfère documenter le vrai parcours : les décisions, les bugs, les erreurs, les moments où ça avance, les moments où ça bloque.
-
-C’est pour ça que ce blog existe.
-
-Pour raconter la création de Sessio de l’intérieur, en mode journal de bord. Pas en mode startup bullshit. En mode : voilà ce que j’ai fait, voilà pourquoi je l’ai fait, voilà ce que j’ai appris.
-
-Et le point de départ, c’est celui-là : je voulais une app de muscu simple, propre, française, qui respecte vraiment le moment de la séance.
+**Tymike94**

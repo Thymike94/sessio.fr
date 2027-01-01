@@ -1,81 +1,86 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Article — Blog Sessio</title>
-  <meta name="description" content="Article du journal de bord de Tymike94, créateur de Sessio." />
-  <meta name="theme-color" content="#0a0a0a" />
-  <meta name="robots" content="index,follow" />
-
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="Article — Blog Sessio" />
-  <meta property="og:description" content="Journal de bord de Tymike94, créateur de Sessio." />
-  <meta property="og:image" content="https://sessio.fr/web-app-manifest-512x512.png" />
-
-  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/blog.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Archives du blog · Sessio</title>
+  <meta name="description" content="Retrouve tous les anciens chapitres du carnet de Sessio.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://sessio.fr/blog/article.html">
+  <meta name="theme-color" content="#101211">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" href="/assets/v2/logo.png">
+  <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Le carnet de Sessio">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+  <link rel="stylesheet" href="/assets/v2/carnet.css">
+  <script defer src="/assets/v2/site.js"></script>
+  <script defer src="/assets/v2/carnet.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Sessio">
+  <meta property="og:title" content="Archives du blog · Sessio">
+  <meta property="og:description" content="Retrouve tous les anciens chapitres du carnet de Sessio.">
+  <meta property="og:url" content="https://sessio.fr/blog/article.html">
+  <meta property="og:image" content="https://sessio.fr/assets/v2/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+  const slug=new URLSearchParams(location.search).get('slug');
+  if (["carnet-musculation", "suivre-progression-musculation", "temps-repos-musculation", "biset-triset", "poids-du-corps-lest", "planifier-semaine-musculation", "calculer-allure-course", "carnet-course-a-pied", "musculation-et-course", "journal-nutrition", "preparer-repas-semaine", "chapitre-13-pourquoi-j-ai-choisi-sessio-max", "chapitre-12-les-widgets-en-black-et-cream", "chapitre-11-une-coche-pour-lancer-le-chrono", "chapitre-10-le-bug-de-la-seance-qui-revenait", "chapitre-09-pourquoi-je-documente-la-creation-de-sessio", "chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui", "chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet", "chapitre-06-gratuit-pro-et-essai-sans-carte", "chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible", "chapitre-04-le-coeur-de-sessio-la-seance", "chapitre-03-apprendre-a-construire-en-construisant", "chapitre-02-faire-simple-au-lieu-de-faire-gros", "chapitre-01-pourquoi-j-ai-commence-sessio"].includes(slug)) location.replace('/blog/'+slug+'/');
+  </script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Archives du blog · Sessio",
+      "description": "Retrouve tous les anciens chapitres du carnet de Sessio.",
+      "url": "https://sessio.fr/blog/article.html",
+      "inLanguage": "fr-FR"
+    }
+  ]
+}</script>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Retour à l'accueil Sessio">
-        <span class="brand-mark">S</span>
-        <span>Sessio<span class="accent">.</span></span>
-      </a>
-
-      <nav class="top-nav" aria-label="Navigation principale">
-        <a href="/">Accueil</a>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="masthead">
+    <div class="shell bar">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" alt="">Sessio</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="/#pendant">La séance</a>
+        <a href="/#progression">L’application</a>
+        <a href="/#max">Sessio MAX</a>
         <a href="/blog/">Blog</a>
-        <a href="/contact/">Contact</a>
-        <a href="/confidentialite/">Confidentialité</a>
-        <a class="nav-cta" href="https://app.sessio.fr/">Ouvrir l'app</a>
+        <a href="/outils/">Outils</a>
+        <a href="/#faq">FAQ</a>
       </nav>
-    </header>
-
-    <main>
-      <article class="article-layout">
-        <a class="back-link" href="/blog/">← Retour au blog</a>
-
-        <header class="article-header">
-          <div id="articleTags" class="tag-row"></div>
-          <h1 id="articleTitle">Chargement de l'article...</h1>
-          <p id="articleExcerpt" class="article-excerpt"></p>
-          <div class="article-meta">
-            <span id="articleDate"></span>
-            <span aria-hidden="true">·</span>
-            <span id="articleReadingTime"></span>
-          </div>
-        </header>
-
-        <div id="articleContent" class="article-content"></div>
-      </article>
-
-      <section class="app-callout">
-        <div>
-          <p class="eyebrow">Découvrir Sessio</p>
-          <h2>Sessio, l’app de muscu construite par un pratiquant.</h2>
-          <p>
-            Programmes, séries, reps, chrono de récup, historique : l’essentiel pour suivre tes séances sans te prendre la tête.
-          </p>
-        </div>
-        <a class="btn-primary" href="https://app.sessio.fr/">Ouvrir Sessio</a>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>© <span id="year"></span> Sessio. Créé par un pratiquant, pour les pratiquants.</p>
-      <div>
-        <a href="/">Accueil</a>
+      <a href="/app/" class="button download">Télécharger <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="Menu de navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+<div class="article"><p class="kicker">Le carnet de Sessio</p><h1>Retrouve ton article</h1>
+<p>Le carnet a changé d’adresse. Choisis un chapitre ou <a href="/blog/">parcours le blog</a>.</p>
+<div class="reading-list"><a href="/blog/chapitre-13-pourquoi-j-ai-choisi-sessio-max/"><small>Chapitre 13</small>Pourquoi j’ai choisi Sessio MAX</a><a href="/blog/chapitre-12-les-widgets-en-black-et-cream/"><small>Chapitre 12</small>Les widgets en Black et Cream</a><a href="/blog/chapitre-11-une-coche-pour-lancer-le-chrono/"><small>Chapitre 11</small>Une coche pour lancer le chrono</a><a href="/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/"><small>Chapitre 10</small>Le bug de la séance qui revenait</a><a href="/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/"><small>Chapitre 09</small>Pourquoi je documente la création de Sessio</a><a href="/blog/chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui/"><small>Chapitre 08</small>Où en sont Android, le web et iOS ?</a><a href="/blog/chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet/"><small>Chapitre 07</small>Les galères techniques qui font grandir le projet</a><a href="/blog/chapitre-06-gratuit-pro-et-essai-sans-carte/"><small>Chapitre 06</small>Gratuit, Pro et essai sans carte</a><a href="/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/"><small>Chapitre 05</small>Mettre Sessio en ligne et le rendre accessible</a><a href="/blog/chapitre-04-le-coeur-de-sessio-la-seance/"><small>Chapitre 04</small>Le cœur de Sessio, c’est la séance</a><a href="/blog/chapitre-03-apprendre-a-construire-en-construisant/"><small>Chapitre 03</small>Apprendre à construire en construisant</a><a href="/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/"><small>Chapitre 02</small>Faire simple au lieu de faire gros</a><a href="/blog/chapitre-01-pourquoi-j-ai-commence-sessio/"><small>Chapitre 01</small>Pourquoi j’ai commencé Sessio</a></div></div>
+  </main>
+  <footer class="footer">
+    <div class="shell foot">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" loading="lazy" alt="">Sessio</a>
+      <div class="footlinks">
+        <a href="/app/">Ouvrir Sessio</a>
         <a href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
         <a href="/contact/">Contact</a>
         <a href="/confidentialite/">Confidentialité</a>
+        <a href="/suppression-compte/">Supprimer mon compte</a>
       </div>
-    </footer>
-  </div>
-
-  <script src="./assets/blog.js" defer></script>
+      <div class="foot-stores">
+        <a href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" rel="noopener noreferrer" data-store="app_store" data-placement="footer">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" rel="noopener noreferrer" data-store="google_play" data-placement="footer">Google Play</a>
+      </div>
+      <small>© 2027 Sessio</small>
+    </div>
+  </footer>
 </body>
 </html>

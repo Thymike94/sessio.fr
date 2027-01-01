@@ -1,127 +1,299 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Blog Sessio — Journal de bord de Tymike94, créateur de Sessio</title>
-  <meta name="description" content="Le journal de bord de Tymike94, créateur de Sessio : coulisses, décisions produit, galères techniques, lancement web, Android, iOS et construction d’une app de musculation indépendante." />
-  <meta name="theme-color" content="#0a0a0a" />
-  <link rel="canonical" href="https://sessio.fr/blog/" />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sessio.fr/blog/" />
-  <meta property="og:title" content="Blog Sessio — Journal de bord de Tymike94" />
-  <meta property="og:description" content="Les coulisses de la création de Sessio : pourquoi l’app existe, comment elle avance, et les galères traversées pour la construire." />
-  <meta property="og:image" content="https://sessio.fr/web-app-manifest-512x512.png" />
-
-  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="stylesheet" href="./assets/blog.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Blog",
-    "name": "Blog Sessio",
-    "url": "https://sessio.fr/blog/",
-    "description": "Journal de bord de Tymike94, créateur de Sessio.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Sessio",
-      "url": "https://sessio.fr/"
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blog Sessio · Musculation, course à pied et nutrition</title>
+  <meta name="description" content="Des exemples de séances, des calculs d’allure, des repas à préparer et les coulisses de la création de Sessio, racontées par Tymike94.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://sessio.fr/blog/">
+  <meta name="theme-color" content="#101211">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/png" href="/assets/v2/logo.png">
+  <link rel="alternate" type="application/rss+xml" href="/blog/feed.xml" title="Le carnet de Sessio">
+  <link rel="stylesheet" href="/assets/v2/site.css">
+  <link rel="stylesheet" href="/assets/v2/carnet.css">
+  <script defer src="/assets/v2/site.js"></script>
+  <script defer src="/assets/v2/carnet.js"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Sessio">
+  <meta property="og:title" content="Blog Sessio · Musculation, course à pied et nutrition">
+  <meta property="og:description" content="Des exemples de séances, des calculs d’allure, des repas à préparer et les coulisses de la création de Sessio, racontées par Tymike94.">
+  <meta property="og:url" content="https://sessio.fr/blog/">
+  <meta property="og:image" content="https://sessio.fr/assets/v2/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Blog",
+      "url": "https://sessio.fr/blog/",
+      "description": "Des exemples de séances, des calculs d’allure, des repas à préparer et les coulisses de la création de Sessio, racontées par Tymike94.",
+      "name": "Le carnet de Sessio",
+      "inLanguage": "fr-FR",
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/carnet-musculation/",
+          "headline": "Que noter dans ton carnet de musculation entre deux séries ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/suivre-progression-musculation/",
+          "headline": "Comment suivre ta progression en musculation quand les chiffres se contredisent"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/temps-repos-musculation/",
+          "headline": "Comment chronométrer tes temps de repos en musculation ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/biset-triset/",
+          "headline": "Comment noter un biset ou un triset sans perdre une série ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/poids-du-corps-lest/",
+          "headline": "Quels kilos noter pour des tractions lestées ou assistées ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/planifier-semaine-musculation/",
+          "headline": "Comment planifier ta semaine de musculation quand tes horaires changent"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/calculer-allure-course/",
+          "headline": "Calculer ton allure de course et la convertir en km/h"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/carnet-course-a-pied/",
+          "headline": "Un carnet de course que tu pourras relire dans un mois"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/musculation-et-course/",
+          "headline": "Musculation et course à pied dans la même semaine"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/journal-nutrition/",
+          "headline": "Comment saisir les bonnes portions dans ton journal nutritionnel ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/preparer-repas-semaine/",
+          "headline": "Préparer les repas de la semaine avec deux recettes et une liste de courses"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-13-pourquoi-j-ai-choisi-sessio-max/",
+          "headline": "Chapitre 13 — Pourquoi j’ai choisi Sessio MAX"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-12-les-widgets-en-black-et-cream/",
+          "headline": "Chapitre 12 — Les widgets en Black et Cream"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-11-une-coche-pour-lancer-le-chrono/",
+          "headline": "Chapitre 11 — Une coche pour lancer le chrono"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/",
+          "headline": "Chapitre 10 — Le bug de la séance qui revenait"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/",
+          "headline": "Chapitre 09 — Pourquoi je documente la création de Sessio"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui/",
+          "headline": "Chapitre 08 — Où en sont Android, le web et iOS ?"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet/",
+          "headline": "Chapitre 07 — Les galères techniques qui font grandir le projet"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-06-gratuit-pro-et-essai-sans-carte/",
+          "headline": "Chapitre 06 — Gratuit, Pro et essai sans carte"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/",
+          "headline": "Chapitre 05 — Mettre Sessio en ligne et le rendre accessible"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-04-le-coeur-de-sessio-la-seance/",
+          "headline": "Chapitre 04 — Le cœur de Sessio, c’est la séance"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-03-apprendre-a-construire-en-construisant/",
+          "headline": "Chapitre 03 — Apprendre à construire en construisant"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/",
+          "headline": "Chapitre 02 — Faire simple au lieu de faire gros"
+        },
+        {
+          "@type": "BlogPosting",
+          "url": "https://sessio.fr/blog/chapitre-01-pourquoi-j-ai-commence-sessio/",
+          "headline": "Chapitre 01 — Pourquoi j’ai commencé Sessio"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Sessio",
+          "item": "https://sessio.fr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://sessio.fr/blog/"
+        }
+      ]
     }
-  }
-  </script>
+  ]
+}</script>
 </head>
 <body>
-  <div class="page-shell">
-    <header class="site-header">
-      <a class="brand" href="/" aria-label="Retour à l'accueil Sessio">
-        <span class="brand-mark">S</span>
-        <span>Sessio<span class="accent">.</span></span>
-      </a>
-
-      <nav class="top-nav" aria-label="Navigation principale">
-        <a href="/">Accueil</a>
-        <a href="/blog/" aria-current="page">Blog</a>
-        <a href="/contact/">Contact</a>
-        <a href="/confidentialite/">Confidentialité</a>
-        <a class="nav-cta" href="https://app.sessio.fr/">Ouvrir l'app</a>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="masthead">
+    <div class="shell bar">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" alt="">Sessio</a>
+      <nav id="navigation" aria-label="Navigation principale">
+        <a href="/#pendant">La séance</a>
+        <a href="/#progression">L’application</a>
+        <a href="/#max">Sessio MAX</a>
+        <a aria-current="page" href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
+        <a href="/#faq">FAQ</a>
       </nav>
-    </header>
-
-    <main>
-      <section class="blog-hero">
-        <p class="eyebrow">Journal de bord · coulisses · Sessio</p>
-        <h1>Je raconte la création de Sessio, étape par étape.</h1>
-        <p class="hero-subtitle">
-          Ici, je partage le parcours réel derrière Sessio : les raisons du projet, les choix produit, les bugs, les galères techniques, le lancement web/Android/iOS et les prochaines étapes.
-        </p>
-
-        <div class="hero-actions">
-          <a class="btn-primary" href="#articles">Lire les chapitres</a>
-          <a class="btn-secondary" href="https://app.sessio.fr/">Tester Sessio</a>
-        </div>
-      </section>
-
-      <section class="featured-grid" aria-label="Points clés">
-        <article class="mini-card">
-          <span class="mini-icon">🧩</span>
-          <h2>Origine</h2>
-          <p>Pourquoi Sessio existe et quel problème l’app essaie vraiment de résoudre.</p>
-        </article>
-        <article class="mini-card">
-          <span class="mini-icon">🛠️</span>
-          <h2>Construction</h2>
-          <p>Les choix produit, les refontes, les bugs et les décisions techniques.</p>
-        </article>
-        <article class="mini-card">
-          <span class="mini-icon">🚀</span>
-          <h2>Lancement</h2>
-          <p>Web, Android, iOS, paiements, retours utilisateurs et suite du projet.</p>
-        </article>
-      </section>
-
-      <section id="articles" class="articles-section">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow">Tous les chapitres</p>
-            <h2>Journal de bord</h2>
-          </div>
-
-          <label class="search-box">
-            <span>Rechercher</span>
-            <input id="searchInput" type="search" placeholder="ex : iOS, Firebase, Pro, séance..." autocomplete="off" />
-          </label>
-        </div>
-
-        <div id="articlesGrid" class="articles-grid" aria-live="polite"></div>
-        <p id="emptyState" class="empty-state" hidden>Aucun article trouvé pour cette recherche.</p>
-      </section>
-
-      <section class="app-callout">
-        <div>
-          <p class="eyebrow">Le projet derrière le blog</p>
-          <h2>Sessio se construit publiquement, sans bullshit.</h2>
-          <p>
-            Je partage les coulisses d’une app de musculation française, indépendante, pensée par un pratiquant pour les pratiquants.
-          </p>
-        </div>
-        <a class="btn-primary" href="https://app.sessio.fr/">Ouvrir Sessio</a>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <p>© <span id="year"></span> Sessio. Créé par un pratiquant, pour les pratiquants.</p>
-      <div>
-        <a href="/">Accueil</a>
+      <a href="/app/" class="button download">Télécharger <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></a>
+      <button class="menu" hidden aria-expanded="false" aria-controls="navigation" aria-label="Menu de navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+<section class="cover">
+  <div class="shell spread">
+    <div><p class="kicker">Blog · Musculation, course et nutrition</p>
+      <h1>Le carnet<br>de <em>Sessio.</em></h1>
+      <p class="lead">Comment comparer deux séances quand tu as gagné une répétition mais soulevé moins de kilos ?</p>
+      <a class="button" href="/blog/suivre-progression-musculation/">Lire le guide <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a>
+    </div>
+    <div class="chart" aria-label="Deux séances de développé couché à 60 kg">
+      <div class="chartline"><strong>Développé couché</strong><span>60 kg</span></div>
+      <div class="reps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="chartline"><strong>Première série</strong><span>+1 rep</span></div>
+      <p>Et sur l’ensemble de la séance ?</p>
+    </div>
+  </div>
+</section>
+<div class="shell archive">
+  <div data-filters hidden>
+    <label>Rechercher dans le carnet<input type="search" placeholder="Ex. tractions, 5 km, recettes…" autocomplete="off"></label>
+    <div class="choices"><button type="button" value="" aria-pressed="false">Tout</button><button type="button" value="Musculation" aria-pressed="false">Musculation</button><button type="button" value="Organisation" aria-pressed="false">Organisation</button><button type="button" value="Course" aria-pressed="false">Course</button><button type="button" value="Nutrition" aria-pressed="false">Nutrition</button><button type="button" value="Coulisses" aria-pressed="false">Coulisses</button></div>
+    <p role="status"></p>
+  </div>
+  <section id="guides" data-section><h2>Les guides pratiques</h2>
+    <div class="list-guides"><a data-entry="Musculation" data-keywords="1 10 11 18 2 3 30 4 40 45 8 9 aide ajoute ajuste analyses appelle après attente aujourd aurais aussi avais avant avec barre beaucoup besoin bilan carnet change changes changé charge chiffres choisis coche cochées colonnes combien commence commencer commentaire comparent comptent concision confirmer consiste cours courte dans debout dernier dernière deux deuxième devant différentes différents donnera décochées déjà détaillé développé ensuite essaie essentiel exemple exercice exercices faire fait fenêtre fini fontaine forcément fouiller gagnée garde garder gestes gratuite historique horizontal hésites imagine information inscrit inscrits instant inverses jamais jour kg kilos laisse laissées laquelle large libère ligne long lundi machine matériel max mieux modèle moment mots musculation méritent même nombre note notes notre objectif obtiens occupée ouvre papier passage passé pendant permet peux piles place plan planifier plus plusieurs poids poignée poulie poulies pour pourquoi pourra pourras premières prendre prise prochain prochaine programme progression près précise prévu puis quand quel quelle quelques question quitter rappeler recalculer reconnaître recopiant rejoindre relire relis repos reprends ressemblent restent retour retrouver reviens réalisé réglages répondre répétition répétitions résultat résultats réussi saisir salle sans sauras sauvegarder semaine sensations sessio seul simplement siège sortir souvenirs souvent suffit suivant suivre surbrillance séance séances sépare série séries tard temps terminer test tirage tout trois utiles utilises utilisé utilisée valeurs vaut version vestiaire viens voici vraiment écris écrit était" href="/blog/carnet-musculation/">
+    <div><small>Musculation · 4 min de lecture</small>
+    <h3>Que noter dans ton carnet de musculation entre deux séries ?</h3><p>Trois séries de tirage, une poulie occupée et un changement de charge. Voici comment garder une trace utile de ce que tu as vraiment fait.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Musculation" data-keywords="1 11 18 2 22 23 24 25 3 320 375 380 4 440 5 6 60 62 7 8 9 abord addition additionner affiche aider ajoute ajouté alors apporte apprend aucune aurais aurait automatique autre avais avancé avant avec avoir baisse barre bilan biset calculateur calcule carnet cela cette change changement changes changé chaque charge chiffres choisir cinq combien comme comment comparables comparaison comparaisons compare complète compter couché côté dans date dates dernières deux deuxième distinct donne doublé détail détaillé développé effacée elle ensemble entre exactement exercice expliquent expliquer facilitent faire fais fait faites faut façon fictif fixe gagnées gardant garde garder gardé gratuit haltères histoire historique huit identique information interpréter janvier kg kilos lundi lundis max meilleure mention mettrais milieu mouvement multiplier mérite même neuf occupe ouvrir partie passages passes passé passée personnel peut peux phrases place plus pour pourtant pouvoir première premières presque principal progressé près prévu puis quatrième quelle question raconte rapport raté regarde relecture repos repère reste retenu retrouve retrouver retrouves reviens réalisé référence réponse répétition répétitions résultat saisir semaine semble sert sessio seul stable suis supplémentaire séance séances séparément série séries tard temps tirés total trois troisième trouveras uniquement unité utile utilisais variante voici volume vérifie vérifier écris être" href="/blog/suivre-progression-musculation/">
+    <div><small>Musculation · 3 min de lecture</small>
+    <h3>Comment suivre ta progression en musculation quand les chiffres se contredisent</h3><p>Une répétition gagnée, un volume en baisse. Compare quatre lundis au développé couché pour comprendre ce que chaque chiffre raconte.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Musculation" data-keywords="00 04 05 06 1 10 125 135 15 18 2 25 30 35 45 55 90 abord active affiche ainsi ajouter ajustent après aucune automatique autour avance avant avec barre besoin biset boutons carnet cause changement changer changes changé chaque charge chiffre choisis chrono chronométrée coches combien comparer conditions connais considères corrige cours dans depuis dernière deux deuxième dire directement disques durent durée durées début décalage décompte démarre démarrer démarres départ dépend détail elles enregistrer ensuite entre essai exercice faire fais faut finir fois garde garder geste glisse gratuit groupe horaires identifier idée inconnue indique laissé lancement lancer lances lieu ligne lignes mardi max message min minuteur modifier mois moment mouvement même note observes oublié ouvre part passage passages passer passé pause pauses permettent personnalisées peux plus plutôt poses poste pour prends prochaine prochaines programme proposées prépare prévue puis quand quel quelle quelles rappellent rapprocher recopier rejoindre relecture relever reliras repos reprenant reprise rouvre réglage réponds répétition répétitions résultats sauras secondes sens sessio seul simplement soit sonne sonnerie sont souvent suffit suivante surtout séance séances sélectionner série séries tableau temps terminée tour tous valeurs valide valider valides vendredi veulent veux viennent viens viser voir vérifier écart écoulé écris écrites événement" href="/blog/temps-repos-musculation/">
+    <div><small>Musculation · 3 min de lecture</small>
+    <h3>Comment chronométrer tes temps de repos en musculation ?</h3><p>Comment 90 secondes de repos deviennent 2 min 05 entre deux séries, et comment régler le chrono pour retrouver tes repères.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Musculation" data-keywords="1 10 12 18 2 3 45 8 9 abord absent accessibles adopte ajoute ajouter appartient appelons après arrêt attendu attente aucune aurait aussi automatique autour autre autres avantage avec avoir barre bien biset carnet case cette chacun change chaque charges chiffres choisis chrono chronométré cinq circuit coche cocher coché colonne commande comportement compris compte construire cours croire créer curl dans dernière deux deuxième différent distinguer droite durées décochée déjà démarre enchaînement enchaînes encore enlève ensuite entre exercice exercices faire fait faite faut fois garde garder gauche gratuit groupe haut illustrer imagine immédiatement indiquent individuelle interruption juste kg laisser lecture lettres libellé libre ligne lignes maintenant maintien mais manque max mention mesure mouvement mouvements musculation même numéros options ordre page papier passait pendant permet personnalisées peut peux place porte poser poulie pour premier prochaine programme précédent prédéfinies préfères présents prévu prévue prévues puis puisque quand recopier refaire regarde regroupement regroupés remplie renseigner repos reprendre reste retirer retour retrouver rien règle réalisée résultats saisie sans sein servent sessio seule seulement signe simplement situation soit sont suffit suis suite suivant supprimer séance série séries tableau termines terminé tirage tiret total tour tours tout toutes triset trois troisième téléphone uniquement utilise validation valider validées veux vide viens vise voici vérifie zéro écris éditeur était être" href="/blog/biset-triset/">
+    <div><small>Musculation · 4 min de lecture</small>
+    <h3>Comment noter un biset ou un triset sans perdre une série ?</h3><p>Trois séries de tirage, deux de curl. Organise le groupe, coche les mouvements au bon moment et retrouve ta place après une interruption.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Musculation" data-keywords="1 10 152 16 18 2 20 320 432 45 480 54 6 72 74 8 80 912 abord affiché aide alors alternes analyses application assistance assisté assistées aucun aussi autre avant avec badge barre base besoin bien bilan boucle bouton bras calcul carnet ceinture cette champ change changes changé chaque charge chargée chercher chiffre choisir choisis classique colonne comme commence compare compares compte comptes concernée connais connaît consulter convention corps couleur côté côtés dans demande dernière deux différents dips disponibles disque donc donne doublerais début déjà dépend détaillé elle encore ensemble entraînement entre entres entrée erreur exemple exercice exercée faire faut fois force formule garde graduée gratuitement identifie identiques indique indépendantes informations instant inventer jour kg kilos laquelle lest lestées libres ligne lignes lisible lorsque machine mais matériel max mesure mode modes mois montage montre mouvement même mêmes nombre note obtiens passe passé petit peut peux pied piège plus poids pompes positif poulie pour prenons précise préparer puis pèses quand quatre quelle question relire relis renseigné reprenons représente repères reste restera retenu retire retrancher rowing réalisé réalisées répond répétition répétitions résultat révèle saisi saisie saisir saisis saisissant salle sens sessio seule signe soit somme sont séance séances sélecteur séparément séparés série séries tard tirage touche toujours tractions travailles trois utilise utilises utilisée valeur variante variantes viens vient violet volume vérifie vérifier écart écris élastique évite être" href="/blog/poids-du-corps-lest/">
+    <div><small>Musculation · 4 min de lecture</small>
+    <h3>Quels kilos noter pour des tractions lestées ou assistées ?</h3><p>Distingue ton poids, le lest et l’assistance avec quatre exemples de saisie. Vérifie aussi le volume d’une série réalisée par côté.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Organisation" data-keywords="10 11 12 15 17 18 19 2027 23 25 26 30 31 4 7 9 abord accessibles adapter ajoute ajouteras applique appui aucun aucune aussi autorise avant avec besoin bilan bouger bouton calendrier cases celui cette change changer chaque cherche choisir choisis coche cocher comme commence commun connais connaîtras contenu contrôle correspond crée créer créneau créé dans date dates depuis deux deuxième dimanche disponibilités dois donc dont durablement décaler décalé décision déjà délai déplace déplacer déplacé désactiver détail détaillé emploi encore enregistrés ensemble ensuite entraînement entre envie exemple fais fait faut fera finalement gagner garde gratuit gratuite hebdomadaire heure horaires huit illustrent imaginons imprévu inclus intervalle isolée janvier jeudi jeudis jour jours juste laisser long lundi lundis main maintiens mais manipules mardi matin max min minutes modèle modèles mois même notamment notifications options organiser ouvre partir permet personnaliser personnalisée peut peux place planifier planifiées planning plus plusieurs pour pratique premier prend prochaine prochains programmer progression propres préparer puis quand quatre quelles raison rapide rappel rappeler rappels recommencer regarde regrouper relire relis remplir rendez reprends restent retrouver revanche règle réalisée réglage réglages répéter répétition répétitions résultats samedi samedis semaine semaines sept sert sessio seulement sont sors souhaité souvent suivantes séance séances sélectionne sélectionnés temps termine tombe touche toucher tout toute tranquille travail trois téléphone uniquement variable venir version veux vingt voici vois vont vous vérifie être" href="/blog/planifier-semaine-musculation/">
+    <div><small>Organisation · 4 min de lecture</small>
+    <h3>Comment planifier ta semaine de musculation quand tes horaires changent</h3><p>Un lundi fixe, des jeudis variables et un samedi sur deux. Programme sept rendez-vous en trois réglages et déplace les imprévus.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Course" data-keywords="0 00 02 09 1 10 12 15 18 2 24 25 27 3 30 300 315 33 330 333 37 38 41 42 45 475 5 520 6 60 600 7 8 91 accueil additionne affiche affichée allure allures apparaissent arrondies aurait autre avaient avant bien bizarre calcul calculateur calculatrice calculer carnet celui centièmes change chaque cherches choisis chrono cinq combien commence comment comparaisons comprend contient convertis cours course couru dans demi depuis dernier dernière deux deuxième deviennent diffère distance distances divise donne donnent donnerait douze durée durées décimales décrire déjà départ elle enregistrer entrer environ exactement exemple existe fait fonctionné garde garder gratuits heure heures huit jusqu kilomètre kilomètres km leur lieu lisibles longueur manuelle mesures min minute minutes montre moyen moyenne même obtiens ouvre paraît parcours passage pause peuvent pied piège plus portions pour prend prennent puis quelle question recopiée regarde rempli repars représente reste retire retrouver retrouves rythme réglé répond résultat saisie saisis secondes semaine sens sept sessio seule seulement simple soit sont sortie tapes tapis temps tenir terrain tiens trente trois utilise viens virgule vitesse vitesses voici vérifie vérifier écart écrans écris" href="/blog/calculer-allure-course/">
+    <div><small>Course · 3 min de lecture</small>
+    <h3>Calculer ton allure de course et la convertir en km/h</h3><p>De 7,5 km en 41 min 15 s à 5 min 30 s au kilomètre. Refais le calcul, retrouve la vitesse sur tapis et vérifie la moyenne de deux tronçons.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Course" data-keywords="00 1 10 12 16 18 22 23 27 30 34 35 36 4 48 5 6 60 8 80 9 accessible additionner aide ajouter alerte aller allures alternes apparaît arrives arrivée arrêt aurait autre avant avec bord boucle calcul canal caractères cardiaque carnet champs changer chaque chiffres choisis chrono colonne commence comparer compléter comptent console corriger course court dans date dates dehors dernière dernières deux distance distances donne dont durée déjà dénivelé départ détail détour effort elles encore enregistrement enregistrer expliquent extérieur facultatifs fermé feux fiche fiches fixes fois fréquence garde gratuite guide heure historique imaginons intérêt isoler janvier jour kilomètre kilomètres km laisse laquelle lieu lignes lorsque manque manuelle marche mesures min minute minutes modifier moins mois montre mots moyenne même mêmes note notes ouvre ouvriras parc parcourir parcours passage passages pause petit peux phrase pied place plus plusieurs pont portail positif pour premier première pris privilégie privés propre précis précisions présente puis quais quand quatre recopie refaire relises renseigne reprends repère ressenti restent retiens retour retrouver retrouves rouvres saisi saisie sans sauras seconde secondes sens sessio seulement seules soir soit sortie sorties source souvent souviens suffi suite sélectionne tableau tapis tard terrain tient total touche tour tours tout toutes trace trois utiles utilise utilises vaguement version veux viennent voir vérifier écart était éviteras" href="/blog/carnet-course-a-pied/">
+    <div><small>Course · 3 min de lecture</small>
+    <h3>Un carnet de course que tu pourras relire dans un mois</h3><p>Quatre sorties, une pause au portail et deux tours du parc à comparer. Voici les quelques détails à noter pour comprendre tes chronos un mois plus tard.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Organisation" data-keywords="05 1 10 11 12 14 15 18 19 2 20 2027 21 25 28 3 33 35 38 4 40 45 50 55 7 accessibles accueil actif activité activités agenda ajout ajoute alterne analyses après aussi avais avancées avant avec base bondé calcul calendrier carnet celles celui cette change changent chaque chez choisir choisis chrono compare comptant contrôle correspondent course courses créneau créneaux créé dans demande depuis dernières deux devient dimanche disponible disponibles distance dois doit donc donnent durée durées décalée décider déjà départ dépasses déplace déplacer détaille effectuée encore entre entrer essai exemple fais fictif fixe fois font fréquence garde gardes gratuitement guide hebdomadaire heure heures historique horaires identiques incluses interruption janvier jeudi jeudis jour journée jours laisser leur lundi lundis maintiens maison manuel matin max mercredi midi min minutes modèles mois moment muscu musculation même noter nouveau occupe occupent occurrences organisation ouvre paraît pars partie passe passée pauses pendant permet personnaliser personnel peux pied place placer planifier planning plus porte pour premier prend prennent prenons prochain prochaines préparation puis quand quatre quel quelques raccourci recommence relevée relis remplace rendez rentres reporte repère restent retour revoir rien rythme récapitulatif réelle répètent répétition réserver réservés réunion salle sans secondes semaine semaines sert sessio seule seuls soir soirée sont sortie sorties souvent suite suivantes supposons séance séances sélectionne sépare temps tenir termines tombe touche toucher toujours tourné toute trajets télétravail uniquement utilise vendredi vestiaire viennent vous vérifie écourter épaule était être" href="/blog/musculation-et-course/">
+    <div><small>Organisation · 4 min de lecture</small>
+    <h3>Musculation et course à pied dans la même semaine</h3><p>Deux séances en salle et deux sorties à pied tiennent-elles dans ton agenda ? Compte les trajets, programme les répétitions et déplace une séance isolée.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Nutrition" data-keywords="0 070 1 100 105 12 125 18 180 2 21 210 25 250 4 40 42 420 5 50 6 650 75 76 8 84 abord accessible actif actions affichage affiche ajout ajoutée aliment aliments analyser aperçu arrondi assiette attention autre avec avoine bande barres base bilan boisson bouton calcul champ chaque cherche chercher chiffres choisis clavier code cohérent comme compare complètes compléter comprise compte consommé contient correspond correspondre corriger cuisines dans dates demande dessus devant dicter diffère divise dois donc donne doublon décrire décrit déjeuner déjà dîner emballage enfin enregistrer enregistré enregistrés entier entrée erreur essai essaie exemple faire faut fiche fictive flocons format fraises garder grammes gratuite imagine imprimés inclut indique ingrédient ingrédients jour journal jours kcal ligne lignes main mangé masse max micro millilitres modifier mots multiplicateur multiplie mérite même nature nombre noter nutrition ouvre paquet parfum passent pendant petit peut peux phrase planifiée plat plus plusieurs pointillés portion pots pour pourquoi prenons proche produit proposée protéines préparer prévu prévue puis quand quantité quantités quart quelques rapide rappelle recette regardes relis repas reprends représente repérer ressaisir reste restent retirer retrouver retrouveras référence réponse résultat saisi saisie saisir saisis scanne scannes selon semaine seront sessio simplement soit sous souvent surtout séparément tient total touche tous trois tête unique unités utilise valeur veille verre version voies vérification vérifie vérifier yaourt yeux écrire éléments énergie étiquette évite" href="/blog/journal-nutrition/">
+    <div><small>Nutrition · 3 min de lecture</small>
+    <h3>Comment saisir les bonnes portions dans ton journal nutritionnel ?</h3><p>Un pot de 125 g, une étiquette pour 100 g et un dîner déjà compté. Vérifie les unités, relis ta dictée et repère les doublons dans le journal.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Nutrition" data-keywords="1 100 150 200 240 250 270 300 320 360 4 400 440 450 550 650 75 80 accessible acheter acheté achètes actif affichée agenda ajoute ajouter ajuste alors amis ancienne aperçu assiette assiettes aussi autres avais avance avant avec base bien calcul calcule cette champ change changement chaque chez chiches choisis cinq collègues commence comment commençant commun compte concassées conserve conserver contient contribution copie courgettes courses couvrira croix créer créneau créneaux cuisines côté dans dehors demandent depuis deux différente disponible dois doit donne donner déjeuner déjeuners déjeunes déjà départ détail détaillés dîner dîners elle endroit ensuite entière entoure entre essai exemple extérieur faire faut fiche fiches final finalement fois font gardons gratuite habitude historique hors identique indique indiquer ingrédients jeudi jour journal journée laisses lancer leur libellés libre ligne lignes liste lundi légumes maintenant maison mangé mardi mauvais max meal mention mercredi mesuré midi moyen multiplierait même mêmes nombre noter nouvelle nutrition nutritionnel obtiens onglets opération oubliée ouvre part partage partie passe permet petit peux placard planifier planifiée planifiés plat plats poids point pois portant portion portions pour poêlée prep produit programme préparation préparer préparé préparées prévois prévues prévus prêt pâtes pèse quand quantité quantités quarts quatre quelqu quelques recette recettes recopier remplir renseigne repas reprenons représente représentent repérer reste retenir retirer retrouve retrouver retrouves récipient répartir répète saisis sans semaine sept seras sert sessio seule seulement signifie simplement soir sont suivre sélectionne tableau tomates total touche toucher toute trois trop unité utilise utilisent vendredi version veux voir vois vérifie vérifier égale" href="/blog/preparer-repas-semaine/">
+    <div><small>Nutrition · 4 min de lecture</small>
+    <h3>Préparer les repas de la semaine avec deux recettes et une liste de courses</h3><p>Deux recettes et six repas suffisent pour apprendre à calculer tes courses, ajuster une quantité quand le planning change et noter ta part du plat.</p></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a></div>
+  </section>
+  <section id="journal" data-section>
+    <h2>Le journal de bord</h2>
+    <p class="lead">Les coulisses de l’application, racontées par <a href="/blog/auteur/">Tymike94</a>. <a href="/blog/chapitre-01-pourquoi-j-ai-commence-sessio/">Lire depuis le début</a></p>
+    <div class="list-journal"><a data-entry="Coulisses" data-keywords="abonnement accessible achats actives aller analyse anciens annuel annuelle année aperçu apparaître appareil appelais appli apporte apprendre après argent assez assistance attendent aussi automatique automatiques autre avais avancée avant avoir bancaire bien bilan boutique carnet carte celle chapitre charge chiffonnait choisi choisir choix cinquième cochées comparer comptes confirmer conserver content continuer couché coup cycle côté dans depuis derrière deux devant disparaît disponible donne donner données dont droit durée déclic découvrir déjà détaillé développé effet elle encore enregistré entière entraînement entre envie essai essayer estimation exact exemple faire fait faut fermée finir fois fonction fonctionner formule garder gratuit gratuitement générer historique hésité indiqués intéresse intérêt jour journal jours laisse laquelle maintenant marre max mensuel mensurations mettre mises moins mois moment montrer muscles musculaire même mêmes noter nouvel nutritionnel offre ouvrir parlais parle parler partir passer payante peine personne peut peux plus possibilité pour pourrait pouvoir première premières prendre pris prix programme proposer proposition propositions préfère prévu puisse quand quatorze quelqu quels quitte quoi reconnus refus regarde remontant rentrer rep repassant repos reprendre reps ressortent restaurables reste restent retrouver retrouves rien réglage régler résultat résumé sais sans semaine sera sert sessio soit sont stockage suggestion suis suivante suivi suivre séance série séries tard tarif temps tendances tentant terminée tiens tient touches toujours tout toute tranquille troisième trouvé truc très utile utilise vais vende version veux viens vient voir vois voulais voulu vérifier écartes écran évidemment être" href="/blog/chapitre-13-pourquoi-j-ai-choisi-sessio-max/">
+    <span class="entry-no">13</span><div><small>Chapitre 13 · <time datetime="2027-01-01">1 janvier 2027</time> · 3 min de lecture</small>
+    <h3>Pourquoi j’ai choisi Sessio MAX</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="02 accueil actions activé ailleurs aime ajouter aliment aller apparaît apprendra assez attaché aucun aurais aussi autant autre avais avant avec avoir barre beaucoup belles black blocs bonnes bord bouton boutons brouillon calories capture captures carte chacun chapitre chaque chemin chercher choisir clair commencer comprendre concerné configuration confond continue corporel cours course cream créer côte dans demandais depuis descends dessous dessus deux devoir directement donne double déjà détail encore endroits enfin entier entoure envie fait faut façon façons finissais fois fonction fonctionnement fond garde grammes grande haut idéalement idées info jolie jour journal juger juste lequel ligne lire macros main masqué max menthe mesure mettre midi mieux même niveau noté nouveau nutrition objectif objectifs oublier ouvre ouvrir page passage perds petit peut peux piège placard place plaisait planifier plus plusieurs police pour prendre problème produit progression propres préfère préparant puis quand quantités quoi raccourci raccourcis raison ranger rapides regarder relire rendre rentrer repris ressemblerait reste revoir rire rubrique réponse réussi réussis scanner semaine sessio seule sombre sous suivi sujet surtout symbole séance tableau tendance tiennent tiens titre toucher tout toutes trois trouvais téléphone vais vaut vert veux vide viens virer voir vois voulais vraiment widget widgets écran écrans évidente être" href="/blog/chapitre-12-les-widgets-en-black-et-cream/">
+    <span class="entry-no">12</span><div><small>Chapitre 12 · <time datetime="2027-01-01">1 janvier 2027</time> · 3 min de lecture</small>
+    <h3>Les widgets en Black et Cream</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="activé aime ajoute ajouter aller allégé apprécie appuyer après aspect assez assistance attend aussi automatique auxquels avais avec avoir beaucoup belle bien biset bout calcul cardio casse celle changent changer chaque charge chiant chiffres chose chrono classique coche cochées commun compte corps corrige couché cours crainte côté côtés dans demandé dernier dernière dessin deux deuxième dire distinguer doit donc droite déclenche décocher déjà démarre démarrer départ déroulait développé effort elle enchaîner enchaînes endroit ensuite entre envie essayant exemple exercice exercices faire fait faite fini fois gainage gardé gauche gratte haltères idée inventer laisse lance lest libres libère ligne lignes logique loin machine machines maintenant merveille mettre modifier moins mouvement même partout passe passer pause petite petits peux pile plus plusieurs poids point possibilité pour pouvoir premier première prise programme prévu prévue puis quand quinze quoi refonte regardant regarde relis rentre rep repos reposer reprend reps repérer ressemblent reste retirer retour retrouve revenir ronds route récupère récupération réglages répétitions résultat réussi saisis salle sans second secondes seule seuls suite surbrillance séance série séries tapés telle tiens tient tour tourner toute toutes tractions triset trois troisième trompe téléphone unilatéral validée vaut veux vide viens voir volume voulais voyant écart écran étaient était" href="/blog/chapitre-11-une-coche-pour-lancer-le-chrono/">
+    <span class="entry-no">11</span><div><small>Chapitre 11 · <time datetime="2027-01-01">1 janvier 2027</time> · 3 min de lecture</small>
+    <h3>Une coche pour lancer le chrono</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="accueil affaires agit aime allait allé alors appeler appli appui appuie assez auraient aurais aussi autant autre avais avec avoir bien bonne bouton brouillon celle cette chapitre charges choisi choisis coches cochée cochées compte consiste corps correction couché cours créneau dans demandais depuis dernier deux devait devrait disparu doit doute déjà démarres départ développé encore endroits enregistrement enregistrer enregistré entraînement envie essayer exacte exercices existant faire fait faites faut fermes fermeture finir fois garde garder gens haut historique imagine impossible information jour laisse laissé logiquement lundi lundis mettre modèle moindre moment même mêmes nombre notamment oublié parce parcours passer perdre peut peuvent planning plus plusieurs pour pouvoir prochaine programmes programmée préciser préparer puis quand quel quelques quitter ranger rapide rattachée reconnais refait regardant regarder relancée rendu repartir reprendre reprends reprise reps reste retirer retrouve retrouver retrouves reviens rien route rouvrir référence réutilises sacré sans sauvegarder savoir semaine semaines sessio seule sortie souvient suis suivante séance série séries tant tard test tester tous train trois trop truc téléphone vais valider validé vicieux viens vois voulais vraiment vérifier écran étais était être" href="/blog/chapitre-10-le-bug-de-la-seance-qui-revenait/">
+    <span class="entry-no">10</span><div><small>Chapitre 10 · <time datetime="2027-01-01">1 janvier 2027</time> · 3 min de lecture</small>
+    <h3>Le bug de la séance qui revenait</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="activation améliorer appli apprend après arrive attendre aujourd aurai auras auront aussi autre avec avis avoir bien blog bouton carte celui chances change chapitre chemin choix chose choses chrono commencer comment comparer compliqué comprendre connexion conseils contredire couché cours dans date demandant depuis deux deuxième dimanche début décider décision découvre déjà détail développé elle engueuler entre envie essai essayer exemple explique faire fais fait faut façon ferait fichier finir franchement garde garder grand gratuit historique idée indépendant iphone jours jusqu laisse lire loin mais manuelle mettre modèle moins mois moment monte mots muscu mélange même niveaux note nouvelle offre ouvre paquet pareil parle pause pendant peut peux place plaisir plaît plus point pour pourquoi pourrais pratiquant pratiquants prends problème prochaine programme programmes progresser progression projet préfère présenter puisses quand quatorze quel quelque quelques questions quoi raconte raconter rappelle relisant repensant repos reprend reste retrouver route rouvrir réponses résultat résumer sacré sais salle sans saura semaine semaines sessio simple sortir suis suivante suivre surtout séance séries temps test tiendra tiens tout trouve très tymike94 uniquement utile utilisant version veux viens vois voulant vouloir vraies vraiment écran écrire" href="/blog/chapitre-09-pourquoi-je-documente-la-creation-de-sessio/">
+    <span class="entry-no">09</span><div><small>Chapitre 09 · <time datetime="2026-05-14">14 mai 2026</time> · 3 min de lecture</small>
+    <h3>Pourquoi je documente la création de Sessio</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="14 2026 accueil accéder achat agréable aimerais ajouter aller android appelait apple appli application arrivant assez attendant aujourd aurai aussi autour avec beaucoup bout boutique bêtises carnet celle cette changé chapitre chercher chose chrono coin commencer commencé comment comprend comprendre compte comptes concrets configuration connect correspond courbe creuser côté dans date demander demandes depuis dire distinguer distribue dois donner début découvre découvrir déjà dépend développeur effectivement elle entraînements envie essaie essais essayer exercice existe expliqué faire fais fait fichier google grand gratuitement générée gêné idée installer intégrés intéresse iphone jour lancer ligne liées main maison mise moins moment même navigateur notamment ordinateur ordre organiser oublié ouvrir parce parcours particulièrement partie passage peut peux play plus pose possibilité pour pouvoir pratiquant premier premiers prendre principe probablement produits programme progression projet préfère préparer puis puisse quand quel quelqu quelque quitte quoi raconter radar recevoir recul refaire regarde relirai renvoie reprendre reps reste rester retours retrouve retrouver réponse salle sans savoir sert servent sessio seule simple site store suis suit sujets séance temps tentation test tests tourner tout toute traiter tranquillement travaille téléphone utiliser vais version veut veux vite voilà vérifier écran étapes être" href="/blog/chapitre-08-android-web-ios-ou-en-est-sessio-aujourd-hui/">
+    <span class="entry-no">08</span><div><small>Chapitre 08 · <time datetime="2026-05-14">14 mai 2026</time> · 3 min de lecture</small>
+    <h3>Où en sont Android, le web et iOS ?</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="accès adresse aide anodin appareil appelle apple appli application arrivé arrête aussi autre avant avec avoir base bien bonne bons bout bouton carte censés certificats changé choisisses chose choses chrono classer commence comment comprendre comprends compte comptes configurations connect connecter connexion content coup côté dans dehors demandé derrière deux devant différence différentes différents dire directement distinguer domaine domaines donner données dont doute droit décisif déjà déplacer détail développeur elle encore endroits environnement envoi envoie essais exactement exemple faire faisais faisait faut ferme fichier fictives fini firebase fois force formulaire garde google générer imagine impeccable index indique indépendamment informations intérêt iphone juste lire maintenant marcher message mien mieux moment musique méfier même navigateur notamment ordre outils ouvre ouvres page paiement paraître parcours parler pars parti passait pendant permet personne peut peuvent play plus plusieurs pour presque problème produits préciser préfère quel quelle quelqu recevoir reconnaît reconnecte redirections regarder renseignement renvoie reproduire reste retour retrouver retrouves retrouvé revenant revenu reviens règles récupération récupéré résultats sait savoir selon servent serveur service services sessio session sont sort souci sous store stripe suis séances tant test tombes toujours tournait tout toute train transaction transporter travaillant travailler trois très téléphone vais valides version vide vite voulais vouloir vérification webhook yeux écran étais était étape être" href="/blog/chapitre-07-les-galeres-techniques-qui-font-grandir-le-projet/">
+    <span class="entry-no">07</span><div><small>Chapitre 07 · <time datetime="2026-05-12">12 mai 2026</time> · 3 min de lecture</small>
+    <h3>Les galères techniques qui font grandir le projet</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="14 abonnement abonnera accessible accumulé accès achat ailleurs aimerais alarme aller analyse android apple appli appuyé après argent arrive assez aucune aujourd aussi autant automatiser autre avec avoir bancaire barre billing bonne bouger bouton bête carnet carte cette changes choisir choisis choses comment comparer composer compte connu consommer continuer correct correspondant création créer côté dans demande derrière deux deuxième devant dimanche doit donnent droits drôle décider décision découvres défendre démarrent déplace développement encore entraînement entre envie essai essayer exercice exercices expliquer fais faudra faut fermes financer fois fonctionne fonctionnement gagnes gardes google gratuit gratuite historique intéresse intérêt iphone jamais jour jours juger juste limite loin maintenant mettrais mettre mieux même mêmes noter offres option organises parlé partent partie passages passe passer payant payante payer payé penser peux play plus plusieurs pour pouvoir premier prendre programme progression projet projette proposer préparation prépares périodes quand quatorze quelqu raison regardes rendre renseigner rentres reprends repères restant reste retrouver revanche rouvrir résilier sache salle sans sauf savoir semaine servir sessio stripe suivante système séance séances sûrement temps tenais tenir teste touché tout transaction travaillé trouverais truc téléphone tête version veux viens voilà vois voudrais vraie vérifier étant être" href="/blog/chapitre-06-gratuit-pro-et-essai-sans-carte/">
+    <span class="entry-no">06</span><div><small>Chapitre 06 · <time datetime="2026-05-11">11 mai 2026</time> · 3 min de lecture</small>
+    <h3>Gratuit, Pro et essai sans carte</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="accueil adresse adresses aime ajoutent ajouter alors android appli application appuyer assez attaquer attendant aurais aussi autant autre avait avant avec avoir beaucoup bien blog bonne boutiques bouton carnet cette chantier chez commences comment comprennes compris concrète configuration connecte connecter connexion continue côté dans demande depuis derrière deux devant distribuer dois domaine découvre déjà départ emmène encore endroit envie envoyé essaie essayer expliquer expérience facile faire fais fait faut ferme fichier fonctionne gratuitement icône icônes imagine impression indication indique intervient intéressait iphone jamais juste lettres leur lien limpide main maintenant manip mauvaise menu moins montre morceaux même navigateur notamment obtiens ouvert ouvre ouvres ouvrir page parce parcours partage partie partir passage passes passé petit peux poser pour pourquoi pouvoir pris projet propre prépare préparé présentation puisse quand quel quelqu questions quoi rapidement rattraper reconnaissable reparlerai ressemblent retenir retrouve retrouver retrouves revient rien safari salle semble sens sert sessio signature site situation soit sous store suis séance temps tenais test teste tombes toucher tout travailler trois téléphone validations version versions veux viens voir vois voulais écran écrire était être" href="/blog/chapitre-05-mettre-sessio-en-ligne-et-le-rendre-accessible/">
+    <span class="entry-no">05</span><div><small>Chapitre 05 · <time datetime="2026-05-10">10 mai 2026</time> · 3 min de lecture</small>
+    <h3>Mettre Sessio en ligne et le rendre accessible</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="aime aller android après arrêté assez assume attend aussi autour autre autres avancer avant avec avoir banc besoin bien bout celle celui change changes changé chaque charge chercher chose choses chrono cloche coche combien comme commun complètement compte compteur conclusion conditions connais continué corps correctement couché côté dans dessiner deux deuxième différence différentes dois dont début dédiée défilait déjà développé entière entre envie exemple exercice exercices faire fais faisait faite faut façon fiche finie fixe fond franchement gamer garder genre haltères heure historique hors improviser intérêt iphone jusqu justement lance laquelle ligne maintenant mais message minute minutes moins moment monde mouvements musique même niveaux ordre paire parce pars particulière passer passé passées pause pendant perf petit peut peux place poser pour poussée pouvait premier prend prendre prends pris problème près prévu pénible quand quelles quitte records regardant regarde regarder repos reprendre reps reste retour retrouve retrouver revenant reviens revoir récup récupération réellement réponds salle seconde secondes sens sessio simple situation souci soulever suis surveiller séance séances série séries temps test testé tienne tirer toujours tourne tout toute travaillé trente truc très téléphone vers veux viens visible voir vois voulais zéro écran écrite étais était éviter être" href="/blog/chapitre-04-le-coeur-de-sessio-la-seance/">
+    <span class="entry-no">04</span><div><small>Chapitre 04 · <time datetime="2026-05-09">9 mai 2026</time> · 3 min de lecture</small>
+    <h3>Le cœur de Sessio, c’est la séance</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="affaires affiche afficher ancienne android apparaître appareil appli apprend appréhende arrivaient arriver arrière assez aucun aucune aussi autant avais avant avec beau beaucoup bibliothèque bien bonne bord boulot bouton cette change chemin chemins choisi choisir choisis code commence commencé commun complètement comprendre comprenne compte comptes connaît construit contenu couverture côté dans depuis deuxième différence directement dois donnait donne données dont découvres déjà démarrage déplacer emplacement encore endroit enregistrer envie envoi envoyer essaie exactement fait fallu faut façon ferme fichier fichiers firebase flutter fois fonctions format galerie genre génial gérer hébergement idée image impression indépendant instants intérêt jouer jusque juste lances ligne local maintenant manipuler milieu mobile modification modifier moins même navigateur notifications ordinateur oublié ouvert ouvrant parti partie passage petite peut peux photo plus pour pourquoi pouvoir premier première prendre prochain programme projet propre préciser puis quand quelle quelqu quelques questions quitte quoi rapidement reconnaître refaire regarder rends retombe retourne retrouve retrouver revenant revient récupère récupérer résultat sais sait sauf savoir sers serveur souvent suis suite séance séries tableau temps tester tient toucher touches tous tout travailler trompeur trouver truc très téléphone tête venais veut viens vois vraiment vérifier écran être" href="/blog/chapitre-03-apprendre-a-construire-en-construisant/">
+    <span class="entry-no">03</span><div><small>Chapitre 03 · <time datetime="2026-05-08">8 mai 2026</time> · 3 min de lecture</small>
+    <h3>Apprendre à construire en construisant</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="absolument accueil affaires ailles aime aller ambiance ancienne appli apprends appuyer après arrives article assez attends aussi avais avant avec avoir badges banc besoin bien bientôt bilan bonne bonnes bouton cachée cette chacune chaque charge chercher chez choisis chose chrono cochée comme commencer commencé complètement comprends construire construisant crois côté dans différent doit droit durée début défendre déjà démarrer détail endroit envie essaie exercice faible fait falloir faut fois gueule général habituelle idées imagine imagines interfaces intéresse joli jour juste laisse lancer libre libère libérer lire main maintenant mets mettre modifier mois moment monde même niveaux option ouverture ouvres paquet paraît parce partager passer pause penser permet peut peux pire place planning plus plusieurs poses pote pouce pour pouvoir pratique prends prochain progression prépare puis quand quelque questions quoi raisons rallonger regrette remettre remplir rentré renvoyer repos reprendre ressortir reste rester revenir réglage réglages salle selon semaine sers sessio sobre sombres statistiques stats suite surtout séance série temps test tient touches tout toutes trier trois trouve très tête vert veux vidéo viens vient voie voilà vois voudrais voulais vérifier échauffer écran évident être" href="/blog/chapitre-02-faire-simple-au-lieu-de-faire-gros/">
+    <span class="entry-no">02</span><div><small>Chapitre 02 · <time datetime="2026-05-07">7 mai 2026</time> · 3 min de lecture</small>
+    <h3>Faire simple au lieu de faire gros</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a><a data-entry="Coulisses" data-keywords="accrocher aide aime aimé alors ambiance appli applis assez aucune aujourd aurai aurais aussi autre autres avais avance avant avec avoir banc barre beaucoup bien capable certaines cette chaque charge cherchant chez choisis chose choses combien commencer commencé comment comprendre compris compta compte connais couché courage court dans dedans dernière deuxième devient dire domaine donne défi déjà départ départager détail développé entraîne entraînement envie exactement exercice facile facilement fais fait fini fois franchement française garder genre gratté heure huit icône idée imaginais imagine impression incapable installer intéresse journal jours juger juste laisse lancer liés longtemps mais merci moitié moment monté mots muscu même neuf note noter notes noté ordre outil ouvre paru pensant personnel peux pied plaisir plus poche pour pourquoi pris problème prochaine projet précisément précédente préparer puis pénible quelqu rangé rappeler refait regarde remplir remplirai rentrant rep repartir repos reps retenu retrouver revenir récupère réfléchir réponse sais salle sans savoir sensation servir sessio session sonnait sortir souviens sport suis suite suivante suivre sujets super surtout séance série séries tableau tout trace traversé trois trouvais trouver truc très téléphone tête utile utilise vachement vais veux voir vois voulais était être" href="/blog/chapitre-01-pourquoi-j-ai-commence-sessio/">
+    <span class="entry-no">01</span><div><small>Chapitre 01 · <time datetime="2026-05-06">6 mai 2026</time> · 3 min de lecture</small>
+    <h3>Pourquoi j’ai commencé Sessio</h3></div><span class="jump" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></span></a></div>
+  </section>
+  <aside class="after"><p>Un calcul avant de partir ?</p><a class="button" href="/outils/">Allure et volume <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13 13 3M5 3h8v8"/></svg></a></aside>
+  <a class="quiet" href="/blog/feed.xml">Suivre les publications par RSS</a>
+</div>
+  </main>
+  <footer class="footer">
+    <div class="shell foot">
+      <a class="brand" href="/" aria-label="Sessio, accueil"><img src="/assets/v2/logo.png" width="38" height="38" loading="lazy" alt="">Sessio</a>
+      <div class="footlinks">
+        <a href="/app/">Ouvrir Sessio</a>
         <a href="/blog/">Blog</a>
+        <a href="/outils/">Outils</a>
         <a href="/contact/">Contact</a>
         <a href="/confidentialite/">Confidentialité</a>
+        <a href="/suppression-compte/">Supprimer mon compte</a>
       </div>
-    </footer>
-  </div>
-
-  <script src="./assets/blog.js" defer></script>
+      <div class="foot-stores">
+        <a href="https://apps.apple.com/fr/app/sessio-carnet-de-musculation/id6769478512" rel="noopener noreferrer" data-store="app_store" data-placement="footer">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.tymike94.sessio" rel="noopener noreferrer" data-store="google_play" data-placement="footer">Google Play</a>
+      </div>
+      <small>© 2027 Sessio</small>
+    </div>
+  </footer>
 </body>
 </html>

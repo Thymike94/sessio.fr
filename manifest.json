@@ -1,18 +1,25 @@
-OPTIONNEL — ajouter un lien "Blog" dans la homepage
-
-Ton index.html actuel est un fichier statique avec du CSS inline.
-
-Pour ajouter un lien vers le blog, cherche une zone de navigation ou de CTA dans `index.html`, puis ajoute simplement :
-
-<a href="/blog/" class="cta cta-secondary">
-  <span class="cta-icon">📚</span>
-  Lire le blog
-</a>
-
-Si tu veux un lien ultra simple sans dépendre d'une classe existante :
-
-<a href="/blog/" style="color:#5eff9a;font-weight:700;text-decoration:none;">
-  Blog
-</a>
-
-Ce fichier est volontairement séparé pour ne pas modifier ta homepage sans contrôle.
+{
+  "name": "Sessio",
+  "short_name": "Sessio",
+  "description": "Ton carnet de musculation pour suivre tes séries et ta progression.",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/",
+  "lang": "fr"
+}

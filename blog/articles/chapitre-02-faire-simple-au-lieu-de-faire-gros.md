@@ -1,91 +1,41 @@
 # Chapitre 02 — Faire simple au lieu de faire gros
 
-Quand tu commences une app, tu as envie de tout mettre.
+Si je mets sur l’accueil toutes les idées que j’ai pour Sessio, il va bientôt falloir s’échauffer le pouce avant de commencer la séance.
 
-C’est presque automatique. Tu imagines une fonctionnalité, puis une autre, puis une autre. Au bout d’un moment, dans ta tête, ton app devient un mélange entre un tracker muscu, un réseau social, un coach, un calendrier, un tableau de bord de performance, un système de progression, une app de nutrition, une app de bien-être, et un mini-jeu.
+Le pire, c’est que je peux défendre chacune de ces idées. J’aime les stats. J’aime bien le côté jeu vidéo des niveaux et des badges. Un planning, c’est pratique. Partager une séance avec un pote aussi. Me voilà déjà avec un paquet de bonnes raisons de remplir l’écran.
 
-Sur le papier, ça donne l’impression d’un produit énorme.
+## Le test du banc libre
 
-Dans la vraie vie, ça peut surtout donner une app lourde, confuse, et impossible à finir correctement.
+Imagine que tu arrives à la salle et que le banc que tu voulais vient de se libérer. Tu poses tes affaires et tu ouvres l’appli d’une main.
 
-## Le premier piège : confondre richesse et qualité
+Qu’est-ce qu’il te faut maintenant ?
 
-Au début, tu peux croire que plus une app a de fonctionnalités, plus elle est forte.
+Pour moi, c’est le nom de la séance et de quoi la lancer. Si j’ai déjà commencé, c’est de quoi la reprendre. Le bilan de la semaine peut rester un peu plus bas. Le détail de ma progression sur plusieurs mois, je veux pouvoir aller le chercher quand j’ai le temps de le lire.
 
-Mais en bossant sur Sessio, j’ai compris un truc assez vite : **une fonctionnalité moyenne ne rend pas l’app meilleure. Elle l’alourdit.**
+Ça paraît évident, dit comme ça. Quand tu viens de passer du temps à construire un bel écran de statistiques, crois-moi, tu as très envie que tout le monde le voie dès l’ouverture.
 
-Si tu mets un historique, il doit être utile.
+## Une option qu’on regrette d’avoir cachée
 
-Si tu mets un chrono de récupération, il doit vraiment aider pendant la séance.
+Prends le temps de repos. Tu choisis peut-être ta durée habituelle une bonne fois pour toutes. Là, je comprends très bien que tu ailles dans les réglages.
 
-Si tu mets un système de programmes, il doit être compréhensible.
+Maintenant, ta série vient de te mettre dans le dur et tu voudrais juste rallonger un peu la pause. Tu imagines ressortir de la séance, modifier ton réglage général, revenir, puis penser à remettre l’ancienne durée pour le prochain exercice ?
 
-Si tu mets du social, il doit avoir une raison d’exister, pas juste être là parce que “les apps modernes ont un feed”.
+C’est le même chrono. Selon le moment, le bouton doit être à un endroit complètement différent.
 
-C’est là que j’ai commencé à revoir ma façon de penser Sessio.
+J’essaie de trier mes idées avec ces trois questions.
 
-## La vraie priorité : le temps passé en séance
+- Est-ce que j’en ai besoin à chaque série ?
+- Est-ce que je m’en sers surtout quand je prépare ma séance ?
+- Est-ce que ça m’intéresse une fois rentré chez moi ?
 
-J’ai fini par me poser une question beaucoup plus simple :
+Déjà, ça libère de la place.
 
-> Quand quelqu’un est à la salle, qu’est-ce qui doit être fluide au point de disparaître ?
+## Eh oui, je veux quand même que ça ait de la gueule
 
-La réponse était claire.
+J’ai un faible pour les interfaces sombres avec des touches de vert. C’est ce que j’avais en tête pour Sessio dès le début. J’aime cette ambiance assez sobre qui laisse ressortir une charge, une série cochée ou le bouton qui permet de démarrer.
 
-Il faut pouvoir :
+Le jour où je mets du vert sur absolument tout parce que je trouve ça joli, tu as le droit de me renvoyer cet article.
 
-- démarrer une séance rapidement ;
-- voir les exercices sans fouiller partout ;
-- valider les séries au fur et à mesure ;
-- lancer ou subir le moins possible le chrono de récup ;
-- garder une trace propre à la fin ;
-- retrouver l’historique pour progresser.
+**Si je vois tout de suite où appuyer, on tient déjà quelque chose.** Après, il reste à vérifier que le bouton fait bien ce que j’attends de lui. Et ça, j’apprends en le construisant.
 
-Tout le reste est secondaire si ce cœur-là n’est pas agréable.
-
-C’est pour ça que j’ai commencé à penser Sessio comme une app qui doit faire peu de choses, mais les faire très bien.
-
-## Le style aussi devait servir cette idée
-
-Je voulais une app sombre, premium, avec des accents verts. Pas juste parce que c’est joli, mais parce que ça correspond à l’ambiance que je voulais : fitness tech, salle, concentration, progression.
-
-L’idée, ce n’était pas de faire une app médicale ou froide.
-
-Je voulais quelque chose qui parle à un pratiquant. Quelque chose qui donne envie d’ouvrir l’app avant une séance, pas un truc qu’on subit comme une feuille Excel.
-
-L’identité visuelle fait partie du produit. Si l’app ne donne pas envie, tu ne l’ouvres pas. Si tu ne l’ouvres pas, tu ne suis rien. Et si tu ne suis rien, l’app ne sert à rien.
-
-## Dire non est devenu une compétence produit
-
-Le plus dur, ce n’est pas toujours de trouver des idées.
-
-Le plus dur, c’est de ne pas toutes les mettre maintenant.
-
-J’ai dû apprendre à différencier :
-
-- ce qui est essentiel ;
-- ce qui est utile mais pas urgent ;
-- ce qui est séduisant mais dangereux ;
-- ce qui peut attendre une version future.
-
-Par exemple, un module très poussé de statistiques peut être génial. Mais s’il détourne l’énergie du suivi de séance, il peut être trop tôt.
-
-Une partie sociale peut être intéressante. Mais si l’expérience de base n’est pas impeccable, ça devient du bruit.
-
-Un système de gamification peut motiver. Mais s’il est mal intégré, il peut devenir artificiel.
-
-## Le choix que j’essaie de garder
-
-Aujourd’hui, ma ligne directrice est simple : **Sessio doit aider le pratiquant à mieux vivre et suivre sa séance.**
-
-Pas lui compliquer la vie.
-
-Pas lui faire remplir 15 champs inutiles.
-
-Pas lui donner l’impression qu’il doit devenir analyste de données pour progresser.
-
-Une app de muscu doit rester au service de l’entraînement. Elle doit être présente quand elle aide, discrète quand elle gêne, et fiable quand tu as besoin d’elle.
-
-C’est ce principe qui m’a aidé à trier les idées.
-
-Et c’est probablement l’un des apprentissages les plus importants de la création de Sessio : faire simple, ce n’est pas faire pauvre. C’est souvent ce qui demande le plus de discipline.
+**Tymike94**

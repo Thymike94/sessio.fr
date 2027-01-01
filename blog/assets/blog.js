@@ -211,7 +211,7 @@ async function renderArticle() {
 
   try {
     const articles = await fetchManifest();
-    const article = articles.find((item) => item.slug === slug) || articles[0];
+    const article = slug ? articles.find((item) => item.slug === slug) : articles[0];
 
     if (!article) throw new Error("Aucun article dans le manifest.");
 
@@ -270,21 +270,16 @@ async function renderArticle() {
     });
     document.head.appendChild(schema);
   } catch (error) {
+    $("#articleTitle").textContent = "Chapitre indisponible";
     content.innerHTML = `
       <div class="error-box">
         <strong>Article introuvable.</strong><br />
-        Retourne sur <a href="/blog/">la liste des articles</a> ou vérifie le slug dans l'URL.
+        Retourne sur <a href="/blog/">la liste des articles</a> pour retrouver ce chapitre.
       </div>
     `;
     console.error(error);
   }
 }
 
-function setYear() {
-  const year = $("#year");
-  if (year) year.textContent = new Date().getFullYear();
-}
-
-setYear();
 renderIndex();
 renderArticle();
